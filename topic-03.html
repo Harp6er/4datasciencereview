@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第3章 大数据与云计算 · 数据科学导论考点复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">数据科学导论 · 考点分类整理</a>
+  <nav class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">速查表</a><a href="index.html#route">复习路线</a></nav>
+</header>
+<div class="tabs"><a class="tab" href="topic-01.html">1</a>
+<a class="tab" href="topic-02.html">2</a>
+<a class="tab active" href="topic-03.html">3</a>
+<a class="tab" href="topic-04.html">4</a>
+<a class="tab" href="topic-05.html">5</a>
+<a class="tab" href="topic-06.html">6</a>
+<a class="tab" href="topic-07.html">7</a>
+<a class="tab" href="topic-08.html">8</a></div>
+<main class="wrap">
+<section class="chapter-head"><span class="chapnum">03</span><h1>第3章 大数据与云计算</h1></section>
+<p class="chapter-desc">云计算的特点与分类、四项核心技术、虚拟化技术的三个层次、云计算的体系结构。填空 3.1/3.3/3.4/3.7 四连空是本章主干，简述 3.4 与填空 3.4 同源，可互相默写。</p>
+<section class="block"><h2>考点讲解</h2>
+
+<p><strong>1. 云计算的概念。</strong>云计算是通过网络以按需、易扩展的方式获取可配置计算资源（网络、服务器、存储、应用和服务）的服务模式，资源可快速供应与释放，管理成本低。</p>
+<p><strong>2. 云计算的特点（十条）。</strong>超大规模、虚拟化、高可靠性、通用性、高可扩展性、按需服务、极低成本、自动化管理、资源利用率高、运维机制完善。</p>
+<p><strong>3. 云计算的分类（按服务类型）。</strong>IaaS（基础设施即服务）、PaaS（平台即服务）、SaaS（软件即服务）、DaaS（数据即服务）。</p>
+<p><strong>4. 云计算的核心技术。</strong>①编程模型（MapReduce，核心是 Map 与 Reduce 两个函数）；②分布式技术（分布式存储 + 分布式计算）；③虚拟化技术（资源池化的基础）；④云平台技术（统一部署、调度、监控、计量计费）。</p>
+<p><strong>5. 虚拟化技术的三个层次。</strong>基础设施虚拟化（服务器、存储、网络设备虚拟化）、系统虚拟化（操作系统层面）、软件虚拟化（应用层面）。</p>
+<p><strong>6. 云计算的体系结构。</strong>自下而上为基础设施层（IaaS）、平台层（PaaS）、应用层（SaaS），并由云管理平台统一负责资源调度、计量计费与运维管理。</p>
+
+</section>
+<section class="block"><h2>做题技巧</h2>
+<ol class="tips"><li>填空 3.1 只要求「任意四个」，优先写辨识度最高的：超大规模、虚拟化、高可靠性、按需服务（或低成本）。</li><li>填空 3.3 四个空按「资源 → 平台 → 软件 → 数据」的层级顺序填 IaaS、PaaS、SaaS、DaaS；越往上越「开箱即用」，用户自己管的越少。</li><li>填空 3.4 与简述 3.4 同源：四项核心技术缺一不可（编程模型、分布式技术、虚拟化技术、云平台技术）；3.7 的虚拟化三层是其中第三项的展开。</li><li>简述「核心技术」按「模型—分布—虚拟—平台」四块各写 2~3 句，先写名称再解释，最后补一句「四者如何配合」。</li><li>「基于服务」的答题关键词：一切皆服务（XaaS）、按需自助、按量计费、从「买资产」变为「买服务」；还可补一句风险（依赖网络、数据安全、供应商锁定）。</li></ol>
+</section>
+<section class="block"><h2>填空题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 3.1</span></div><span class="qno">第 1 题</span></div>
+<div class="qstem">任意列出云计算的四个特点：<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">超大规模、虚拟化、高可靠性、通用性（任写四个即可）</span></p><div class="exp">参考答案共列十项：超大规模、虚拟化、高可靠性、通用性、高可扩展性、按需服务、低成本、自动化管理、资源利用率高、运维机制完善。★ 考场上写最有辨识度的四条即可：超大规模、虚拟化、按需服务、低成本；「自动化管理」「运维机制完善」属于工程保障类特征，作为备选。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 3.3</span></div><span class="qno">第 2 题</span></div>
+<div class="qstem">根据服务类型，云计算可分为<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">IaaS、PaaS、SaaS、DaaS</span></p><div class="exp">基础设施即服务（IaaS，提供虚拟机/存储/网络）、平台即服务（PaaS，提供数据库、中间件与运行环境）、软件即服务（SaaS，应用直接云端使用）、数据即服务（DaaS，数据与数据服务）。★ 四层递进：越往上越「开箱即用」。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 3.4</span></div><span class="qno">第 3 题</span></div>
+<div class="qstem">云计算的核心技术有<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">编程模型、分布式技术、虚拟化技术、云平台技术</span></p><div class="exp">编程模型（MapReduce，核心是 Map 与 Reduce）、分布式技术（分布式存储 + 分布式计算）、虚拟化技术（资源池化基础）、云平台技术（统一部署、调度、监控与计量计费）。★ 与简述 3.4 完全同源，可互相默写。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 3.7</span></div><span class="qno">第 4 题</span></div>
+<div class="qstem">虚拟化技术包括<u>　　</u>、<u>　　</u>、<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">基础设施虚拟化、系统虚拟化、软件虚拟化</span></p><div class="exp">按虚拟化的对象分三层：基础设施虚拟化（服务器、存储、网络设备虚拟化）→ 系统虚拟化（操作系统层面）→ 软件虚拟化（应用层面，如容器）。★ 由下往上，虚拟化对象越抽象。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>简答题（要点 + 参考答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">简述 3.4</span></div><span class="qno">第 5 题</span></div>
+<div class="qstem">简述云计算的核心技术<span class="src">原文档：第4章（4）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li><strong>编程模型</strong>：MapReduce，核心是 Map 与 Reduce 两个函数，面向 TB 级以上数据集的并行运算；</li><li><strong>分布式技术</strong>：分布式存储（数据切块 + 多副本）与分布式计算（大任务分解 + 并行处理 + 汇总）；</li><li><strong>虚拟化技术</strong>：硬件资源抽象与逻辑转换，一台物理机划分出多个相互隔离的虚拟机，实现动态分配、隔离与复用；</li><li><strong>云平台技术</strong>：对计算、存储、网络资源及大量虚拟机统一部署、调度、监控与运维，提供资源调度、计量计费等服务。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>①<strong>编程模型</strong>：云计算以互联网服务和应用为中心，背后是大规模集群和大数据，需要编程模型对数据进行快速的分析和处理。MapReduce 是一种简化的分布式编程模型，由谷歌开发并成为其核心计算模型，支持 Python、Java、C++ 等语言，能实现高效的任务调度，用于规模较大的数据集（大于 1TB）的并行运算，其核心是 Map 和 Reduce 两个函数。</p><p>②<strong>分布式技术</strong>：包括分布式存储和分布式计算。分布式存储将海量数据切分成数据块并以多副本的方式保存到集群的大量廉价节点上，保证数据的可靠性和可用性；分布式计算则把一个大任务分解后交由大量节点并行处理，再汇总结果，从而突破单机算力的限制。</p><p>③<strong>虚拟化技术</strong>：将计算机的硬件资源进行抽象和逻辑转换，在一台物理机上划分出多个相互隔离的虚拟机，实现资源的动态分配、隔离与复用，是云计算实现资源池化、按需服务和弹性扩展的基础。</p><p>④<strong>云平台技术</strong>：云管理平台负责对云中的计算、存储、网络等资源以及大量虚拟机进行部署、运行、监控和运维管理，提供资源调度、计量计费等服务，为应用提供安全、高性能、可扩展、可管理、可靠和可伸缩的运行环境，使用户能够按需、便捷地使用云端资源。</p><p>上述四类技术相互配合：虚拟化技术实现资源池化，分布式技术与编程模型解决海量数据的存储与并行处理，云平台技术完成资源的统一管理与按需交付，共同支撑起云计算的服务能力。</p></div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>拓展简答（原文档已作答，提纲未单列）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">拓展</span></div><span class="qno">第 6 题</span></div>
+<div class="qstem">简述云计算的体系结构<span class="src">原文档：第4章（2）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>自下而上三层：基础设施层（IaaS）、平台层（PaaS）、应用层（SaaS）；</li><li>云管理平台对三层的资源与虚拟机统一部署、调度、监控与运维，提供计量计费、安全管理等服务；</li><li>分层结构使云计算具备资源池化、按需服务、弹性扩展与服务可度量的特点。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>云计算一般采用分层的体系架构，自下而上由基础设施层、平台层和应用层三层构成。</p><p>①<strong>基础设施层（IaaS）</strong>：将数据中心中大量服务器、存储设备和网络设备经虚拟化后组织成资源池，以虚拟机、虚拟存储、虚拟网络等形式向用户提供计算、存储、网络等基础资源。用户可在其上部署操作系统与应用程序，无需自行购置和维护物理硬件。</p><p>②<strong>平台层（PaaS）</strong>：在基础设施层之上提供数据库、中间件、开发语言与工具以及应用运行及托管环境，用户可在此平台上开发、测试、部署和管理自己的应用程序，而不必管理网络、服务器、操作系统与存储等底层设施。</p><p>③<strong>应用层（SaaS）</strong>：将应用软件统一部署并运行在云端，用户通过各种终端的浏览器或客户端经网络按需使用，软件的安装、升级、维护和安全防护全部由服务提供商负责。</p><p>④<strong>云管理平台</strong>：对上述各层的计算、存储、网络资源和大量虚拟机进行统一部署、调度、监控与运维，提供资源调度、计量计费、安全管理等服务，屏蔽底层硬件与操作系统的差异，为业务系统提供灵活、可靠的部署、运行与管理环境。</p></div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">拓展</span></div><span class="qno">第 7 题</span></div>
+<div class="qstem">谈谈你对基于服务的云计算的理解<span class="src">原文档：第4章（3）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>「一切皆服务」（XaaS）：资源以服务形式按需交付、按量计费，从「买资产」变为「买服务」；</li><li>交付方式服务化：泛在接入、按需自助、按量计费；按服务类型分层：IaaS / PaaS / SaaS 及 DaaS、FaaS 等；</li><li>技术基础：虚拟化与资源池化、多租户与自动化管理、服务商负责可用性与安全维护；</li><li>价值：资本性支出转为运营性支出，弹性伸缩、降低门槛；风险：依赖网络与服务商、数据安全与供应商锁定。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>「基于服务」是云计算最本质的特征，可概括为「一切皆服务」（XaaS）：计算资源不再以购买硬件、软件等产品的形式交付，而是以服务的形式通过互联网按需提供，用户按实际使用量付费，从「买资产」转变为「买服务」。</p><p>①<strong>交付方式服务化</strong>：用户无需建设机房、购置服务器或安装软件，只需通过网络随时取用所需资源，具备泛在接入、按需自助服务和按量计费的特点。</p><p>②<strong>按服务类型分层</strong>：根据服务类型，云计算可分为 IaaS、PaaS 和 SaaS 三类；在此基础上还可扩展出存储即服务、数据库即服务、函数即服务、备份即服务等更细粒度的服务形态。</p><p>③<strong>服务得以实现的技术基础</strong>：虚拟化与资源池化把物理硬件抽象为可灵活切分、动态分配的逻辑资源；多租户与自动化管理由云管理平台实现资源的快速部署、弹性伸缩、监控运维和计量计费；服务提供商负责可用性、可靠性、安全与升级维护，用户只关注自身业务逻辑。</p><p>④<strong>带来的变化与价值</strong>：资本性支出转为运营性支出，显著降低信息化建设门槛与运维成本；资源可随业务负载弹性扩缩，缩短应用上线周期，使中小企业也能使用原本只有大型机构才负担得起的计算能力。</p><p>⑤<strong>需要注意的问题</strong>：用户在一定程度上依赖网络质量和服务商，面临数据安全与隐私保护、服务质量保障以及供应商锁定等风险，需要通过服务等级协议、安全合规、数据加密与备份冗余等措施加以约束。</p></div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">拓展</span></div><span class="qno">第 8 题</span></div>
+<div class="qstem">举例说明云计算在大数据中的应用<span class="src">原文档：第4章（6）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>海量数据的云存储：分布式文件系统与云对象存储，数据分块多副本、容量按需平滑扩展；</li><li>大规模并行计算：云端按需创建 Hadoop / Spark 集群，弹性扩容、用完释放、按量计费；</li><li>云端数据分析与数据服务：云数据仓库、流计算、BI 可视化与机器学习服务，结果以 API 或数据服务对外提供。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>云计算与大数据相辅相成：大数据具有数据量大、类型繁多、产生速度快的特点，需要海量的存储能力和大规模的并行计算能力；云计算以资源池化、弹性伸缩、按需付费的方式提供这些能力，已成为大数据采集、存储、处理与分析的主流承载平台。</p><p>①<strong>海量数据的云存储</strong>：利用分布式文件系统和云对象存储（如 HDFS、阿里云 OSS、腾讯云 COS、Amazon S3 等），把 PB 级的结构化与非结构化数据切分成数据块、以多副本方式保存在大量廉价节点上，容量可按需平滑扩展，既解决大数据「存得下」的问题，又通过冗余保证可靠性，且无需一次性投入昂贵的存储硬件。</p><p>②<strong>大规模并行计算</strong>：在云上按需创建 Hadoop／Spark／MapReduce 集群（如阿里云 EMR、腾讯云 EMR、华为云 MRS、Amazon EMR、MaxCompute 等），把大任务分治到成百上千个虚拟计算节点并行处理；计算资源可在几分钟内弹性扩容，任务完成后立即释放，按实际使用量计费，避免自建集群长期闲置。</p><p>③<strong>云端数据分析与数据服务</strong>：云平台进一步提供云数据仓库、流计算、BI 可视化和机器学习服务，企业无需自建机房即可完成数据清洗、联机分析、实时计算和模型训练，把分析结果直接以数据服务或 API 的形式对外提供。</p></div></div></details>
+</div></div>
+</section>
+<nav class="chapnav"><a class="prev" href="topic-02.html">← 上一章：第2章 大数据概述</a><a class="next" href="topic-04.html">下一章：数据的采集与预处理 →</a></nav>
+</main>
+<footer class="footer">《数据科学导论》复习提纲 · 练习题分类解析 · 整理于 2026</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

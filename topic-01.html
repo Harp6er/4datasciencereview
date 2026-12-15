@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第1章 数据科学概述 · 数据科学导论考点复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">数据科学导论 · 考点分类整理</a>
+  <nav class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">速查表</a><a href="index.html#route">复习路线</a></nav>
+</header>
+<div class="tabs"><a class="tab active" href="topic-01.html">1</a>
+<a class="tab" href="topic-02.html">2</a>
+<a class="tab" href="topic-03.html">3</a>
+<a class="tab" href="topic-04.html">4</a>
+<a class="tab" href="topic-05.html">5</a>
+<a class="tab" href="topic-06.html">6</a>
+<a class="tab" href="topic-07.html">7</a>
+<a class="tab" href="topic-08.html">8</a></div>
+<main class="wrap">
+<section class="chapter-head"><span class="chapnum">01</span><h1>第1章 数据科学概述</h1></section>
+<p class="chapter-desc">数据的概念与分类、数据模型的三层结构、数据科学的概念、研究内容与研究步骤——基础部分的第一站，以概念辨析为主，几乎都是送分题。</p>
+<section class="block"><h2>考点讲解</h2>
+
+<p><strong>1. 数据的概念。</strong>数据是对客观事物属性、状态及其相互关系的符号化记录，是未经加工的原始素材。数据本身只是符号记录，经加工、处理、组织后才形成具有明确语义、能消除不确定性的<strong>信息</strong>；数据是信息的载体和表现形式，信息是数据的解释和提炼。</p>
+<p><strong>2. 数据的分类。</strong></p>
+<ul>
+<li><strong>按结构</strong>：结构化数据（可用二维表表示，如关系数据库中的记录）、半结构化数据（有标签但结构不固定，如 XML、JSON、HTML、系统日志）、非结构化数据（无固定结构，如自由文本、图像、音频、视频）。</li>
+<li><strong>按表现形式</strong>：数值、文本、图形图像、音频、视频、符号等。</li>
+</ul>
+<p><strong>3. 数据模型（按应用层次分三类）。</strong></p>
+<ul>
+<li><strong>概念模型</strong>：面向现实世界，用 E-R 图描述实体、属性与联系，不涉及具体存储；</li>
+<li><strong>逻辑模型</strong>：把概念模型转换为具体数据库可实现的形式，如关系模型、层次模型、网状模型；</li>
+<li><strong>物理模型</strong>：描述数据在存储介质上的存储结构与存取方法（索引、分区、聚集等）。</li>
+</ul>
+<p><strong>4. 数据科学的概念。</strong>数据科学是关于数据的科学，是探索和发现数据中价值的理论、方法和技术，是对从数据中提取知识的研究。</p>
+<p><strong>5. 研究内容（两条主线）。</strong>①<strong>领域数据科学</strong>——用数据研究科学，把数据方法用于生物、医学、交通、城市等领域；②<strong>数据资源开发</strong>——用科学研究数据，研究数据的采集、存储、管理、分析与可视化等共性问题。</p>
+<p><strong>6. 研究步骤（七步）。</strong>提出问题、明确目标 → 收集数据 → 数据预处理 → 探索性分析 → 建模与计算 → 结果评估与解释 → 结果呈现与应用。</p>
+
+</section>
+<section class="block"><h2>做题技巧</h2>
+<ol class="tips"><li>「以上全部 / 以上都是」先逐项验证再选：本章 1.1、1.2 与第 4 章 4.1 都是四个选项全对，不要因为看着「太满」而漏选。</li><li>数据模型三层顺序固定为「概念 → 逻辑 → 物理」，填空按这个顺序写；看到「关系模型」要想到它属于<strong>逻辑模型</strong>，不是概念模型。</li><li>「数据业务化」是应用层面的说法，不在研究步骤之列；研究步骤的第一句是「提出问题」。</li><li>填空 1.2 只有 3 个空：数据｜理论｜技术，别顺手多填一个「方法」导致错位。</li><li>简述题先写一句定义，再用 ①②③ 分点；「关系类」简答（数据与信息、大数据与数据科学）按「区别—联系—相互促进」三层写，条理分最稳。</li></ol>
+</section>
+<section class="block"><h2>选择题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 1.1</span></div><span class="qno">第 1 题</span></div>
+<div class="qstem">数据的结构类型包括（　）。</div><ul class="opts"><li><span class="optkey">A</span>结构化数据</li><li><span class="optkey">B</span>半结构化数据</li><li><span class="optkey">C</span>非结构化数据</li><li><span class="optkey">D</span>以上全部</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">D</span></p><div class="exp">数据的结构类型按组织形式分为结构化、半结构化、非结构化三类，A、B、C 三项都在其中，故选 D。★★ 若题目问「不包括」，才需要找哪一项是编造的。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 1.2</span></div><span class="qno">第 2 题</span></div>
+<div class="qstem">数据的表现形式包括（　）。</div><ul class="opts"><li><span class="optkey">A</span>视频</li><li><span class="optkey">B</span>符号</li><li><span class="optkey">C</span>图像</li><li><span class="optkey">D</span>以上全部</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">D</span></p><div class="exp">数据按表现形式可分为数值、文本、图形/图像、音频、视频、符号等：视频（动态影像）、符号（文字与记号）、图像（静态图形）都是数据的表现形式，故选 D。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 1.4</span></div><span class="qno">第 3 题</span></div>
+<div class="qstem">数据科学的研究步骤不包括（　）。</div><ul class="opts"><li><span class="optkey">A</span>数据业务化</li><li><span class="optkey">B</span>获取数据集</li><li><span class="optkey">C</span>对数据进行预处理</li><li><span class="optkey">D</span>数据感知化呈现</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">A</span></p><div class="exp">数据科学的研究步骤为：提出问题 → 获取数据 → 数据预处理 → 探索性分析 → 建模与计算 → 结果评估 → 结果呈现。「数据业务化」是把数据成果落到业务应用的说法，不属于研究步骤本身，故选 A。★ 对照本章「研究步骤」七步记忆。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>填空题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 1.1</span></div><span class="qno">第 4 题</span></div>
+<div class="qstem">数据模型按照不同的应用层次可分为三种类型：<u>　　</u>、<u>　　</u>、<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">概念模型、逻辑模型、物理模型</span></p><div class="exp">按抽象程度由高到低：概念模型（E-R 图，描述「有什么」）→ 逻辑模型（关系模型等，描述「怎么组织」）→ 物理模型（存储结构与存取路径，描述「怎么存」）。★ 口诀：概念讲关系，逻辑定结构，物理管存储。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 1.2</span></div><span class="qno">第 5 题</span></div>
+<div class="qstem">数据科学是关于<u>　　</u>的科学，是探索和发现数据中价值的<u>　　</u>、方法和<u>　　</u>，是对从数据中提取知识的研究。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">数据、理论、技术</span></p><div class="exp">原文定义句挖空：关于「数据」的科学；探索和发现数据中价值的「理论」、方法和「技术」。★ 三空连读为「数据—理论—技术」，是数据科学区别于传统统计学的标志性表述。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 1.5</span></div><span class="qno">第 6 题</span></div>
+<div class="qstem">数据科学的研究内容有：<u>　　</u>、<u>　　</u>、用科学研究数据和用数据研究科学。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">领域数据科学、数据资源开发</span></p><div class="exp">两条主线：「领域数据科学」＝用数据研究科学（面向具体领域）；「数据资源开发」＝用科学研究数据（面向数据的采集、存储、管理、分析等共性问题）。题干后半句已给出两种说法，按顺序填前两个名称即可。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>简答题（要点 + 参考答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">简述 1.1</span></div><span class="qno">第 7 题</span></div>
+<div class="qstem">简述数据与信息之间的关系<span class="src">原文档：第1章（1）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li><strong>数据</strong>：对客观事物属性、状态及相互关系的符号化记录，是未经加工的原始素材，本身只是符号记录，不必然表达明确含义；</li><li><strong>信息</strong>：经加工、处理、组织后形成的具有明确语义、能消除接收者不确定性的数据，是数据的解释和提炼；</li><li><strong>关系</strong>：①数据是信息的载体和表现形式；②数据须经加工、解释才能转化为信息。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>数据和信息既有区别又紧密联系。</p><p>①<strong>数据</strong>是对客观事物属性、状态及其相互关系的符号化记录，是未经加工处理的原始素材，其本身只是一种符号记录，并不必然表达明确的含义。</p><p>②<strong>信息</strong>是经过加工、处理、组织后形成的、具有明确语义并能够消除接收者不确定性的数据，是对数据的解释和提炼。</p><p>③二者的关系可概括为：数据是信息的载体和表现形式；数据经过加工、解释后才能转化为信息。</p></div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag tag-res">简述 1.3</span></div><span class="qno">第 8 题</span></div>
+<div class="qstem">简述数据科学的概念<span class="src">提纲列为简述题 1.3</span></div>
+<details class="ans"><summary>查看自拟要点（预留题）</summary><div class="ansbody"><div class="subhead">自拟要点（提纲仅列题，暂无官方参考答案）</div><ul class="pts"><li><strong>学科属性</strong>：以数据为研究对象的交叉学科，与统计学、计算机科学、领域科学相互融合；</li><li><strong>研究目标</strong>：探索并发现数据中的价值与规律，把数据变成知识，进而支持决策；</li><li><strong>核心要素</strong>：数据、理论、技术三者缺一不可（对应填空 1.2）；</li><li><strong>与传统统计学的差异</strong>：更强调大规模、多源异构数据与计算能力，属于数据密集型研究范式；</li><li><strong>研究内容</strong>：领域数据科学 + 数据资源开发（对应填空 1.5）。</li></ul><div class="note">此题在提纲中列为简述题，但现有材料未给出参考答案；上面是要点提示，可配合对应章节的填空题、选择题答案自问自答，补全自己的表述。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">简述 1.5</span></div><span class="qno">第 9 题</span></div>
+<div class="qstem">数据科学的研究内容主要有哪些<span class="src">原文档：第1章（5）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>数据的表示与度量、数据的获取与采集、数据的存储与管理、数据的处理与计算；</li><li>数据的分析与挖掘、数据可视化、数据安全与隐私保护、数据科学的应用（共 8 个方面，按序展开）。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>①<strong>数据的表示与度量</strong>：研究数据的类型、结构及数据之间关系的规范化表示和度量方法；</p><p>②<strong>数据的获取与采集</strong>：研究多源异构数据的采集、清洗、集成与预处理方法；</p><p>③<strong>数据的存储与管理</strong>：研究数据库、数据仓库、分布式存储等技术，实现海量数据的高效组织与管理；</p><p>④<strong>数据的处理与计算</strong>：研究分布式并行计算、流计算等大数据计算技术；</p><p>⑤<strong>数据的分析与挖掘</strong>：研究统计分析、机器学习、数据挖掘等从数据中发现知识和规律的方法；</p><p>⑥<strong>数据可视化</strong>：研究将抽象数据转化为直观图形、帮助人们理解数据的技术；</p><p>⑦<strong>数据安全与隐私保护</strong>：研究数据加密、访问控制、隐私保护等安全技术；</p><p>⑧<strong>数据科学的应用</strong>：研究数据在具体领域中的应用模式与数据产品开发。</p></div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>拓展简答（原文档已作答，提纲未单列）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">拓展</span></div><span class="qno">第 10 题</span></div>
+<div class="qstem">简述数据科学的研究步骤<span class="src">原文档：第1章（3）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>提出问题、明确目标 → 收集数据 → 数据预处理 → 探索性分析 → 建模与计算 → 结果评估与解释 → 结果呈现与应用；</li><li>整个过程往往需要反复迭代，不断优化问题定义和分析方法。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>①<strong>提出问题、明确目标</strong>：将实际问题抽象转化为可以用数据回答的研究问题，明确研究目标；</p><p>②<strong>收集数据</strong>：根据问题确定数据来源，通过采集、爬取、查询、调查等方式获取原始数据；</p><p>③<strong>数据预处理</strong>：对数据进行清洗、集成、变换、归约等处理，去除噪声和无关数据，提高数据质量；</p><p>④<strong>探索性分析</strong>：运用统计分析与可视化手段探索数据的分布特征、规律和变量之间的关系；</p><p>⑤<strong>建模与计算</strong>：选择合适的算法和模型（统计模型、机器学习模型等）进行分析、挖掘与计算；</p><p>⑥<strong>结果评估与解释</strong>：对模型和分析结果进行验证、评估和解释，检验其有效性与可靠性；</p><p>⑦<strong>结果呈现与应用</strong>：将结果进行可视化呈现，形成结论和数据产品，为决策提供支持。</p></div></div></details>
+</div></div>
+</section>
+<nav class="chapnav"><a class="prev disabled">已是第一章</a><a class="next" href="topic-02.html">下一章：大数据概述 →</a></nav>
+</main>
+<footer class="footer">《数据科学导论》复习提纲 · 练习题分类解析 · 整理于 2026</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

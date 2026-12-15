@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第9章 大数据安全 · 数据科学导论考点复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">数据科学导论 · 考点分类整理</a>
+  <nav class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">速查表</a><a href="index.html#route">复习路线</a></nav>
+</header>
+<div class="tabs"><a class="tab" href="topic-01.html">1</a>
+<a class="tab" href="topic-02.html">2</a>
+<a class="tab" href="topic-03.html">3</a>
+<a class="tab" href="topic-04.html">4</a>
+<a class="tab" href="topic-05.html">5</a>
+<a class="tab" href="topic-06.html">6</a>
+<a class="tab" href="topic-07.html">7</a>
+<a class="tab active" href="topic-08.html">8</a></div>
+<main class="wrap">
+<section class="chapter-head"><span class="chapnum">08</span><h1>第9章 大数据安全</h1></section>
+<p class="chapter-desc">大数据安全的三大属性、安全问题分类、安全防护技术与隐私保护技术。概念密集、术语易混（同态加密/可搜索加密/数字签名/数字水印），按「对象—目的」逐项对号。</p>
+<section class="block"><h2>考点讲解</h2>
+
+<p><strong>1. 大数据安全的三大属性。</strong>保密性（不被未授权者知晓）、完整性（不被篡改、损坏、销毁，且篡改后能被迅速发现）、可用性（授权者可随时访问）；此外还强调真实性与不可否认性。</p>
+<p><strong>2. 大数据安全问题的分类。</strong>按威胁来源分内部威胁与外部威胁；按安全属性分为保密性、完整性、可用性被破坏；按技术层次分为存储安全、传输安全、计算安全与应用安全。典型威胁如 APT（高级持续性威胁：长期驻留、伪装隐蔽、有组织、针对特定目标、破坏力大、持续时间长）。</p>
+<p><strong>3. 大数据安全防护技术。</strong>身份认证与访问控制（基于角色的访问控制 RBAC：用户—角色、角色—权限两级映射）、数据加密（对称 / 非对称）、数字签名（私钥签名、公钥验证）、数字水印（版权标识）、安全审计与数据溯源、入侵检测与网络流量异常检测（APT 检测）、同态加密、可搜索加密、备份与容灾。</p>
+<p><strong>4. 大数据隐私保护技术。</strong>数据脱敏（对数据变换、屏蔽敏感信息、只呈现数据的统计和特征）、数字扰动与随机化、k-匿名（同一准标识符至少 k 条记录，使攻击者无法由准标识符锁定个体）、差分隐私（中心化 / 本地化）、安全多方计算、同态加密与可搜索加密。</p>
+
+</section>
+<section class="block"><h2>做题技巧</h2>
+<ol class="tips"><li>CIA 三属性对号入座：不被未授权者「知道」→ 保密性；不被「改动」且改动可被发现 → 完整性；授权者可「随时用」→ 可用性（单选 9.1 选 B）。</li><li>差分隐私的分水岭是「第三方是否可信」：第三方可信用中心化，第三方不可信用本地化（单选 9.2 选 D）。</li><li>APT 描述题找错误项：数据源「单一」、目标「无特定」都是错误说法（单选 9.3 选 B）。</li><li>k-匿名的代价是精度与可用性下降，选项里说「发布精度较高」「数据可用性较高」的都错（单选 9.4 选 C）。</li><li>密码学四兄弟按「对象—目的」记：同态加密（密文上可计算）、可搜索加密（密文上可检索）、数字签名（私钥签、公钥验）、数字水印（版权标识）。</li><li>单选 9.6 存在教材口径差异：原卷答案键为 B（数字扰动），而「对数据变换、屏蔽敏感信息、只呈现统计特征」也被一些教材直接定义为数据脱敏（D）。两种说法都要知道；答题按原卷 B，同时把「变换—屏蔽—保留统计特征」三个动作写进过程分。</li><li>填空 9.5 的规范写法是「数据溯源」（原卷写作「数据朔源」，属错别字，按「溯源」记）。</li></ol>
+</section>
+<section class="block"><h2>选择题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 9.1</span></div><span class="qno">第 1 题</span></div>
+<div class="qstem">在传输、存储数据的过程中，确保数据不被未授权者篡改、损坏、销毁或在篡改后能够被迅速发现，是大数据安全的（　）。</div><ul class="opts"><li><span class="optkey">A</span>保密性</li><li><span class="optkey">B</span>完整性</li><li><span class="optkey">C</span>可用性</li><li><span class="optkey">D</span>真实性</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">B</span></p><div class="exp">题干的落点是「不被篡改、损坏、销毁，且篡改后能被迅速发现」，这是完整性的定义；保密性强调不被未授权者知晓，可用性强调授权者可随时访问，故选 B。★ 与填空 9.1、9.2 配套记忆。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 9.2</span></div><span class="qno">第 2 题</span></div>
+<div class="qstem">以下（　）是针对第三方数据收集者的隐私处理操作的非可信性提出的。</div><ul class="opts"><li><span class="optkey">A</span>安全多方计算</li><li><span class="optkey">B</span>数据扰动</li><li><span class="optkey">C</span>中心化差分隐私</li><li><span class="optkey">D</span>本地化差分隐私</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">D</span></p><div class="exp">中心化差分隐私假设存在可信的第三方收集者，由它统一加噪；当第三方不可信时，改用本地化差分隐私，由数据持有者在本地加噪后再上报，故选 D。★ 中心化 vs 本地化：是否依赖可信第三方是唯一分水岭。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 9.3</span></div><span class="qno">第 3 题</span></div>
+<div class="qstem">下列（　）不是关于 APT 的正确描述。</div><ul class="opts"><li><span class="optkey">A</span>长期驻留目标系统，保持系统的访问权限</li><li><span class="optkey">B</span>网络流量异常检测技术的数据源种类较为单一</li><li><span class="optkey">C</span>APT 中恶意代码伪装性和隐蔽性很高</li><li><span class="optkey">D</span>有组织、无特定目标、破坏力大、持续时间长</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">B</span></p><div class="exp">APT（高级持续性威胁）的典型特征是长期驻留、伪装隐蔽、针对特定目标、破坏力大、持续时间长；而网络流量异常检测的数据源其实相当丰富（NetFlow、DNS 日志、代理日志等），所以「数据源种类较为单一」描述错误，故选 B。★ 注意选项 D 中「无特定目标」也是 APT 的错说法——本题 D 虽夹带此语，但原卷答案键给的是 B，按原卷记。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 9.4</span></div><span class="qno">第 4 题</span></div>
+<div class="qstem">以下关于 k-匿名技术的说法中，正确的是（　）。</div><ul class="opts"><li><span class="optkey">A</span>k-匿名通过对数据进行概括和隐匿，发布精度较高的数据</li><li><span class="optkey">B</span>k-匿名使得同一个准标识符至少有 k 条记录，观察者能够通过准标识符连接记录</li><li><span class="optkey">C</span>k-匿名处理后攻击者无法知道某个人是否在公开的数据中，也无法确认某条数据对应的是哪个人</li><li><span class="optkey">D</span>经 k-匿名处理后的数据可用性较高</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">C</span></p><div class="exp">k-匿名要求同一个准标识符组合至少对应 k 条记录，使攻击者无法通过准标识符区分个体，故 C 正确。k-匿名的代价恰恰是数据精度下降、可用性降低，所以 A、D 错；B 把「无法连接」说成「能够连接」，错误。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 9.5</span></div><span class="qno">第 5 题</span></div>
+<div class="qstem">（　）除了能实现基本的加密操作之外，还能实现密文间的多种计算功能。</div><ul class="opts"><li><span class="optkey">A</span>数字水印</li><li><span class="optkey">B</span>数字签名</li><li><span class="optkey">C</span>同态加密</li><li><span class="optkey">D</span>可搜索加密</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">C</span></p><div class="exp">同态加密（homomorphic encryption）支持在密文上直接计算（同态加法、同态乘法），解密后得到明文计算结果，故选 C。★ 数字签名解决身份认证与不可否认，数字水印解决版权归属，可搜索加密解决「在密文中检索关键字」。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 9.6</span></div><span class="qno">第 6 题</span></div>
+<div class="qstem">（　）对数据进行变换，使其中敏感信息被屏蔽，只呈现出数据的统计和特征。</div><ul class="opts"><li><span class="optkey">A</span>安全多方计算</li><li><span class="optkey">B</span>数字扰动</li><li><span class="optkey">C</span>随机化操作</li><li><span class="optkey">D</span>数据脱敏</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">B</span></p><div class="exp">数字扰动通过给数据叠加随机噪声（或做随机化变换）使敏感信息被屏蔽，同时保留数据的统计特征与分布形态，正是「对数据变换、只呈现统计和特征」的典型做法，故选 B（原卷答案键为 B）。★ <b>口径说明：</b>「数据脱敏」是上位概念，「数字扰动」「随机化操作」是它下属的具体手段；若课堂按「数据脱敏＝变换数据使敏感信息被屏蔽、只保留统计特征」的定义讲评，本题也可答 D。无论如何，都要把「变换 — 屏蔽 — 保留统计特征」三个动作写清楚，这是采分点所在。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>填空题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 9.1</span></div><span class="qno">第 7 题</span></div>
+<div class="qstem">大数据安全具有保密性、<u>　　</u>和可用性特点。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">完整性</span></p><div class="exp">三属性即 CIA：保密性（不被未授权者知晓）、完整性（不被篡改/损坏/销毁，篡改可被发现）、可用性（授权者可随时访问）。★ 与单选 9.1 同一组词，「完整性」在本章出现两次。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 9.2</span></div><span class="qno">第 8 题</span></div>
+<div class="qstem">数据存储阶段需要保证数据的<u>　　</u>和可用性。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">完整性</span></p><div class="exp">数据在存储环节同样可能被非法访问、篡改或破坏，因此存储阶段的安全目标是保证数据的完整性与可用性。★ 与填空 9.1 的「完整性」重复出现，属于高频词。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 9.3</span></div><span class="qno">第 9 题</span></div>
+<div class="qstem">数字签名的时候用密钥，验证签名的时候用<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">公钥</span></p><div class="exp">数字签名用发送方的私钥对报文摘要加密（签名），验证时用发送方的公钥解密并比对摘要——因为只有私钥持有者才能生成合法签名，故能验证身份并实现不可否认。★ 口诀：「私钥签名，公钥验证」。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 9.4</span></div><span class="qno">第 10 题</span></div>
+<div class="qstem">基于角色的访问控制需要建立用户-角色、<u>　　</u>的映射。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">角色-权限</span></p><div class="exp">RBAC 的两张映射表：用户—角色（谁扮演什么角色）与角色—权限（角色能做什么操作），权限不直接挂到用户身上，便于批量授权与回收。★ 注意第二张表的完整写法是「角色-权限」。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 9.5</span></div><span class="qno">第 11 题</span></div>
+<div class="qstem">发生数据安全事件后，安全审计为<u>　　</u>提供支撑。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">数据溯源（数据朔源）</span></p><div class="exp">安全审计通过记录并分析系统日志，事后能够还原事件经过、定位责任方，即提供数据溯源（追溯数据流向与操作轨迹）能力。★ 与数据脱敏方向相反：脱敏防「看出去」，审计防「查不出来」。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 9.6</span></div><span class="qno">第 12 题</span></div>
+<div class="qstem">可搜索加密技术是一种基于<u>　　</u>进行关键字搜索查询的方案。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">密文</span></p><div class="exp">可搜索加密把关键词索引建在密文上，用户直接对密文发起关键字检索，服务端在不解密的情况下完成匹配并返回加密结果。★ 与单选 9.5 的同态加密互为对照：一个在密文上计算，一个在密文上检索。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>简答题（要点 + 参考答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag tag-res">简述 9.1</span></div><span class="qno">第 13 题</span></div>
+<div class="qstem">简述大数据安全问题的分类<span class="src">提纲列为简述题 9.1</span></div>
+<details class="ans"><summary>查看自拟要点（预留题）</summary><div class="ansbody"><div class="subhead">自拟要点（提纲仅列题，暂无官方参考答案）</div><ul class="pts"><li>按威胁来源：内部威胁（人员泄露、误操作）、外部威胁（黑客攻击、APT 攻击）；</li><li>按表现形态：数据泄露、数据篡改/销毁、数据不可用、服务中断；</li><li>按安全属性：保密性、完整性、可用性（对应填空 9.1），以及真实性与不可否认性；</li><li>按技术层次：数据存储安全、数据传输安全、数据计算安全、数据应用安全。</li></ul><div class="note">此题在提纲中列为简述题，但现有材料未给出参考答案；上面是要点提示，可配合对应章节的填空题、选择题答案自问自答，补全自己的表述。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag tag-res">简述 9.3</span></div><span class="qno">第 14 题</span></div>
+<div class="qstem">简述大数据安全防护技术<span class="src">提纲列为简述题 9.3</span></div>
+<details class="ans"><summary>查看自拟要点（预留题）</summary><div class="ansbody"><div class="subhead">自拟要点（提纲仅列题，暂无官方参考答案）</div><ul class="pts"><li>身份认证与访问控制：基于角色的访问控制（RBAC，填空 9.4）、最小权限原则；</li><li>数据加密与完整性保护：对称/非对称加密、数字签名（私钥签名、公钥验证，填空 9.3）、数字水印；</li><li>安全审计与溯源：日志记录、行为审计、数据溯源（填空 9.5）；</li><li>网络与边界防护：防火墙、入侵检测、APT 检测与网络流量异常分析（对应单选 9.3）；</li><li>漏洞管理与补丁修复、备份与容灾、密钥管理；</li><li>同态加密、可搜索加密等新型密码学技术（对应单选 9.5、填空 9.6）。</li></ul><div class="note">此题在提纲中列为简述题，但现有材料未给出参考答案；上面是要点提示，可配合对应章节的填空题、选择题答案自问自答，补全自己的表述。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag tag-res">简述 9.4</span></div><span class="qno">第 15 题</span></div>
+<div class="qstem">简述大数据隐私保护技术<span class="src">提纲列为简述题 9.4</span></div>
+<details class="ans"><summary>查看自拟要点（预留题）</summary><div class="ansbody"><div class="subhead">自拟要点（提纲仅列题，暂无官方参考答案）</div><ul class="pts"><li>数据脱敏与数据扰动：屏蔽敏感信息、只保留统计特征（对应单选 9.6）；</li><li>匿名化技术：k-匿名、l-多样性、t-接近性等（对应单选 9.4）；</li><li>差分隐私：中心化差分隐私与本地化差分隐私（对应单选 9.2）；</li><li>安全多方计算：多方协同计算而不泄露各自数据；</li><li>同态加密与可搜索加密：在密文上计算与检索（单选 9.5、填空 9.6）；</li><li>追踪器、可信执行环境等新型方案。</li></ul><div class="note">此题在提纲中列为简述题，但现有材料未给出参考答案；上面是要点提示，可配合对应章节的填空题、选择题答案自问自答，补全自己的表述。</div></div></details>
+</div></div>
+</section>
+<nav class="chapnav"><a class="prev" href="topic-07.html">← 上一章：第8章 大数据可视化</a><a class="next disabled">已是最后一章</a></nav>
+</main>
+<footer class="footer">《数据科学导论》复习提纲 · 练习题分类解析 · 整理于 2026</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第8章 大数据可视化 · 数据科学导论考点复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">数据科学导论 · 考点分类整理</a>
+  <nav class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">速查表</a><a href="index.html#route">复习路线</a></nav>
+</header>
+<div class="tabs"><a class="tab" href="topic-01.html">1</a>
+<a class="tab" href="topic-02.html">2</a>
+<a class="tab" href="topic-03.html">3</a>
+<a class="tab" href="topic-04.html">4</a>
+<a class="tab" href="topic-05.html">5</a>
+<a class="tab" href="topic-06.html">6</a>
+<a class="tab active" href="topic-07.html">7</a>
+<a class="tab" href="topic-08.html">8</a></div>
+<main class="wrap">
+<section class="chapter-head"><span class="chapnum">07</span><h1>第8章 大数据可视化</h1></section>
+<p class="chapter-desc">可视化的四项作用、基于文本的可视化三类、图形可视化的主要图表类型与适用场景、大数据可视化面临的挑战。选择题偏爱「哪个图用于什么」。</p>
+<section class="block"><h2>考点讲解</h2>
+
+<p><strong>1. 大数据可视化的作用（四项）。</strong>观察和跟踪数据、分析数据、辅助理解数据、增加数据吸引力——即「看得见 → 看得懂 → 看透 → 愿意看」。</p>
+<p><strong>2. 基于文本的可视化（三类）。</strong>基于标签云的文本可视化（用字号、颜色、位置表示词频与关键词）、基于树图的文本可视化（用面积表示层级占比）、基于关联的文本可视化（以共现关系、语义相似度构建关系网络）。</p>
+<p><strong>3. 基于图形的可视化（主要图表）。</strong></p>
+<ul>
+<li><strong>散点图</strong>：基本类型包括散点图矩阵、三维散点图、ArcGIS 散点图；用点的位置表示两个（或多个）变量的取值。</li>
+<li><strong>折线图</strong>：用点连成线，适合表现<strong>随时间变化的连续数据</strong>（趋势）。</li>
+<li><strong>柱状图与条形图</strong>：本质相同、方向不同——柱状图<strong>垂直</strong>延伸，条形图<strong>水平</strong>延伸；用于离散类别的数量比较。</li>
+<li><strong>饼图</strong>：普通饼图、复合饼图、分离型饼图；用于表示构成比例。</li>
+<li><strong>桑基图</strong>：用流带的宽度表示流量，<strong>始末端的分支宽度总和相等</strong>。</li>
+<li>其他：树图（treemap）、网络图/关系图、热力图、地图等。</li>
+</ul>
+<p><strong>4. 大数据可视化面临的挑战。</strong>数据规模大（TB～PB 级需聚合、降维、抽样）、数据异构与高维、数据质量与噪声、交互与实时性要求、认知负荷与信息过载、隐私与安全。</p>
+
+</section>
+<section class="block"><h2>做题技巧</h2>
+<ol class="tips"><li>桑基图记「流带宽度守恒」：始末端分支宽度综合相等（单选 8.2 选 A）。</li><li>散点图基本类型只有散点图矩阵、三维散点图、ArcGIS 散点图三种，「复合散点图」是编造项（单选 8.3 选 D）。</li><li>按目的选图：看随时间变化的连续数据 → 折线图；比类别多少 → 柱状图/条形图；看构成比例 → 饼图；看流量去向 → 桑基图。</li><li>方向口诀：柱状图「站着」纵向延伸，条形图「躺着」横向延伸（单选 8.5 选 C）。</li><li>饼图三类「普通、复合、分离型」；文本可视化三类按「词 — 结构 — 关系」记。</li><li>简述「可视化挑战」按「数据侧（规模、异构、质量）+ 系统侧（实时、交互）+ 人侧（认知负荷、隐私）」三层组织。</li></ol>
+</section>
+<section class="block"><h2>选择题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 8.2</span></div><span class="qno">第 1 题</span></div>
+<div class="qstem">下列（　）的特征是始末端的分支宽度综合相等。</div><ul class="opts"><li><span class="optkey">A</span>桑基图</li><li><span class="optkey">B</span>折线图</li><li><span class="optkey">C</span>条形图</li><li><span class="optkey">D</span>柱状图</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">A</span></p><div class="exp">桑基图（Sankey Diagram）用流带表示能量或数量的流动，遵循流量守恒：各分支宽度之和在始端与末端相等，即「始末端的分支宽度综合相等」，故选 A。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 8.3</span></div><span class="qno">第 2 题</span></div>
+<div class="qstem">散点图的基本类型不包括（　）。</div><ul class="opts"><li><span class="optkey">A</span>散点图矩阵</li><li><span class="optkey">B</span>ArcGIS 散点图</li><li><span class="optkey">C</span>三维散点图</li><li><span class="optkey">D</span>复合散点图</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">D</span></p><div class="exp">散点图的基本类型包括散点图矩阵、三维散点图、ArcGIS 散点图三种；「复合散点图」不在基本类型之列，故选 D。★ 三个真项（矩阵、三维、ArcGIS）要记牢，「复合」是干扰项。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 8.4</span></div><span class="qno">第 3 题</span></div>
+<div class="qstem">（　）能显示出随时间而变化的连续数据。</div><ul class="opts"><li><span class="optkey">A</span>散点图</li><li><span class="optkey">B</span>折线图</li><li><span class="optkey">C</span>饼图</li><li><span class="optkey">D</span>柱状图</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">B</span></p><div class="exp">折线图用点连成线，适合表现随时间变化的连续数据（趋势），故选 B。★ 柱状图适合离散类别的数量对比，饼图适合构成比例，散点图用于观察两个变量的相关关系。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 8.5</span></div><span class="qno">第 4 题</span></div>
+<div class="qstem">柱状图和条形图的本质是相同的，只是方向不同。在延伸方向上，柱状图为（　）延伸。</div><ul class="opts"><li><span class="optkey">A</span>水平</li><li><span class="optkey">B</span>斜上方</li><li><span class="optkey">C</span>垂直</li><li><span class="optkey">D</span>斜下方</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">C</span></p><div class="exp">柱状图（column）沿纵向（垂直）延伸，条形图（bar）沿横向（水平）延伸，故选 C。★ 记「柱」子立着（竖直），「条」子躺着（水平）。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>填空题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 8.1</span></div><span class="qno">第 5 题</span></div>
+<div class="qstem">可视化具有<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>四项作用。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">观察和跟踪数据、分析数据、辅助理解数据、增加数据吸引力</span></p><div class="exp">四项作用依次递进：观察和跟踪数据（看得见）→ 分析数据（看得懂）→ 辅助理解数据（看得透）→ 增加数据吸引力（愿意看，漂亮的可视化更易传播）。★ 按教材原文的四个短语顺序默写。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 8.2</span></div><span class="qno">第 6 题</span></div>
+<div class="qstem">基于文本的可视化可分为<u>　　</u>、<u>　　</u>和<u>　　</u>三类。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">基于标签云的文本可视化、基于树图的文本可视化、基于关联的文本可视化</span></p><div class="exp">标签云用字号、颜色、位置表示词频与关键词；树图用面积表示层级占比；关联型用共现与语义关系构建关系网络。★ 按「词 — 结构 — 关系」三个角度记忆。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 8.4</span></div><span class="qno">第 7 题</span></div>
+<div class="qstem">饼图可分为<u>　　</u>、<u>　　</u>和<u>　　</u>三类。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">普通饼图、复合饼图、分离型饼图</span></p><div class="exp">普通饼图（单环，展示一个整体的构成）、复合饼图（多层同心环，展示多个层次或子项的占比）、分离型饼图（把某些扇区拉出以作强调）。★ 与单选 8.5（柱状图垂直延伸）配套记忆。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>简答题（要点 + 参考答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag tag-res">简述 8.3</span></div><span class="qno">第 8 题</span></div>
+<div class="qstem">简述基于文本的可视化分析方法<span class="src">提纲列为简述题 8.3</span></div>
+<details class="ans"><summary>查看自拟要点（预留题）</summary><div class="ansbody"><div class="subhead">自拟要点（提纲仅列题，暂无官方参考答案）</div><ul class="pts"><li>基于标签云：字号、颜色、位置表示词频与关键词，直观发现高频词与主题；</li><li>基于树图：用面积表示层级占比，兼顾分类结构与数量关系；</li><li>基于关联：以共现关系、语义相似度构建关系图，揭示词语之间的关联网络；</li><li>选择依据：关注词频用标签云，关注结构层级用树图，关注词语关系用关联图（对应填空 8.2）。</li></ul><div class="note">此题在提纲中列为简述题，但现有材料未给出参考答案；上面是要点提示，可配合对应章节的填空题、选择题答案自问自答，补全自己的表述。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag tag-res">简述 8.6</span></div><span class="qno">第 9 题</span></div>
+<div class="qstem">简述大数据可视化的挑战<span class="src">提纲列为简述题 8.6</span></div>
+<details class="ans"><summary>查看自拟要点（预留题）</summary><div class="ansbody"><div class="subhead">自拟要点（提纲仅列题，暂无官方参考答案）</div><ul class="pts"><li>数据规模大：TB～PB 级数据难以直接绘制，可视化前必须做聚合、降维、抽样；</li><li>数据异构与高维：多源多类型数据语义不统一、维度极高，可视映射困难；</li><li>数据质量与噪声：脏数据会导致误导性图形，需要清洗与可信度标注；</li><li>交互与实时性：流数据要求实时刷新、增量渲染与流畅交互；</li><li>认知负荷与信息过载：图形过密易造成误读，需权衡美观与准确；</li><li>隐私与安全：可视化结果可能泄露个体敏感信息。</li></ul><div class="note">此题在提纲中列为简述题，但现有材料未给出参考答案；上面是要点提示，可配合对应章节的填空题、选择题答案自问自答，补全自己的表述。</div></div></details>
+</div></div>
+</section>
+<nav class="chapnav"><a class="prev" href="topic-06.html">← 上一章：第6章 大数据分析与数据挖掘</a><a class="next" href="topic-08.html">下一章：大数据安全 →</a></nav>
+</main>
+<footer class="footer">《数据科学导论》复习提纲 · 练习题分类解析 · 整理于 2026</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

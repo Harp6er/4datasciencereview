@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第6章 大数据分析与数据挖掘 · 数据科学导论考点复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">数据科学导论 · 考点分类整理</a>
+  <nav class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">速查表</a><a href="index.html#route">复习路线</a></nav>
+</header>
+<div class="tabs"><a class="tab" href="topic-01.html">1</a>
+<a class="tab" href="topic-02.html">2</a>
+<a class="tab" href="topic-03.html">3</a>
+<a class="tab" href="topic-04.html">4</a>
+<a class="tab" href="topic-05.html">5</a>
+<a class="tab active" href="topic-06.html">6</a>
+<a class="tab" href="topic-07.html">7</a>
+<a class="tab" href="topic-08.html">8</a></div>
+<main class="wrap">
+<section class="chapter-head"><span class="chapnum">06</span><h1>第6章 大数据分析与数据挖掘</h1></section>
+<p class="chapter-desc">大数据分析方法的分类、统计描述指标、时间序列与人工神经网络，外加三道数据挖掘综合大题（Apriori、决策树、K-means）——本章是分值最重的一章，三道计算题按步骤展开。</p>
+<section class="block"><h2>考点讲解</h2>
+
+<p><strong>1. 大数据分析方法的类型（两套分类，别混）。</strong></p>
+<ul>
+<li>按<strong>统计学领域</strong>：描述性分析、探索性分析、验证性分析；</li>
+<li>按<strong>任务难度与产生价值</strong>（由低到高）：描述分析 → 诊断分析 → 预测分析 → 规范分析。规范分析要在预测基础上给出行动方案，难度和价值最高。</li>
+</ul>
+<p><strong>2. 统计描述指标。</strong>集中趋势：平均数、中位数、众数；离散程度：极差、方差、标准差、分位距（四分位差）、离散系数。</p>
+<p><strong>3. 时间序列。</strong>按指标变量性质分确定性时间序列与随机性时间序列；按指标数值的表现形式分时期数列（可相加，数值大小与时间长短直接相关）与时点数列（不可直接相加）；变动因素含长期趋势、季节变动（一年内重复出现）、循环变动（多年周期，长度通常大于一年）、随机变动。</p>
+<p><strong>4. 人工神经网络三层次。</strong>前馈神经网络（信息单向传递，如 BP 网络）、反馈神经网络（含反馈回路，如 Hopfield）、自组织神经网络（无监督竞争学习，如 SOM）。</p>
+<p><strong>5. 数据挖掘三大任务（对应本章三道大题）。</strong>关联规则 → Apriori（连接 + 剪枝）；分类与预测 → 决策树（信息熵 + 信息增益）；聚类 → K-means（分配 + 更新）。</p>
+
+</section>
+<section class="block"><h2>做题技巧</h2>
+<ol class="tips"><li>两套分类体系分清楚：按「统计学领域」分为描述性/探索性/验证性；按「任务难度与价值」分为描述/诊断/预测/规范。填空 6.1 问前者，单选 6.1 问后者，别答串。</li><li>集中趋势与离散程度两组指标先定性：平均数、中位数、众数是集中趋势；极差、标准差、分位距是离散程度（单选 6.2 选 A）。</li><li>时期数列的数值大小与时间长短有关（可加总），时点数列不能直接相加（单选 6.7 选 B）。</li><li>季节变动（一年内重复）≠ 循环变动（多年，周期不固定，通常超过一年）；季节变动 ≠ 长期趋势（单选 6.8 选 B）。</li><li>三道计算题的打草稿顺序：Apriori 先算 L1 再逐轮连接剪枝；决策树先算总熵再逐属性算条件熵；K-means 先写距离表再分配、再更新中心。</li><li>三道题的共同采分点：候选项集与频繁项集要写明支持度计数；信息增益要写出 G = E(S) − E(S|A) 的式子；K-means 每次迭代要写清簇内对象与中心坐标。</li></ol>
+</section>
+<section class="block"><h2>选择题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 6.1</span></div><span class="qno">第 1 题</span></div>
+<div class="qstem">如果按任务难度和产生价值划分，任务难度和产生的价值最大的大数据分析方法的类型是（　）。</div><ul class="opts"><li><span class="optkey">A</span>描述分析</li><li><span class="optkey">B</span>诊断分析</li><li><span class="optkey">C</span>预测分析</li><li><span class="optkey">D</span>规范分析</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">D</span></p><div class="exp">按「由低到高」排序是：描述分析 → 诊断分析 → 预测分析 → 规范分析。规范分析（prescriptive）要在预测基础上进一步给出行动方案，难度与价值最高，故选 D。★ 四者顺序是常考点，按「描述—诊断—预测—规范」排好。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 6.2</span></div><span class="qno">第 2 题</span></div>
+<div class="qstem">描述数据集中趋势的指标有（　）。</div><ul class="opts"><li><span class="optkey">A</span>平均数</li><li><span class="optkey">B</span>极差</li><li><span class="optkey">C</span>分位距</li><li><span class="optkey">D</span>标准差</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">A</span></p><div class="exp">集中趋势的度量是平均数、中位数、众数等；极差、标准差衡量离散程度，分位距（四分位差）也属于离散程度指标。题目问「集中趋势」，只有 A 符合，故选 A。★ 这类题常把「集中趋势」与「离散程度」两组指标混排，先判断问的是哪一组。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 6.7</span></div><span class="qno">第 3 题</span></div>
+<div class="qstem">在时间序列中，数值大小与时间长短有直接关系的是（　）。</div><ul class="opts"><li><span class="optkey">A</span>平均数时间序列</li><li><span class="optkey">B</span>时期数列</li><li><span class="optkey">C</span>时点数列</li><li><span class="optkey">D</span>相对时间数列</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">B</span></p><div class="exp">时期数列反映现象在某一时期内的总量，各期数值可以相加，时段越长累计量越大，故「数值大小与时间长短有直接关系」说的正是时期数列，故选 B。时点数列反映某一时刻的水平，各期不能直接相加（只能相加后取平均），与时间长短没有这种直接关系。★ 口诀：时期看「多长」，时点看「何时」。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 6.8</span></div><span class="qno">第 4 题</span></div>
+<div class="qstem">时间序列在一年内重复出现的周期性波动称为（　）。</div><ul class="opts"><li><span class="optkey">A</span>长期趋势</li><li><span class="optkey">B</span>季节变动</li><li><span class="optkey">C</span>循环变动</li><li><span class="optkey">D</span>随机变动</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">B</span></p><div class="exp">季节变动指现象在一年内随季节变化而呈现的、有规律的、每年重复出现的波动，故选 B。★ 区别：长期趋势是长期的上升或下降；循环变动是多年周期（长度不固定，通常大于一年）；随机变动由偶然因素造成，不可预测。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>填空题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 6.1</span></div><span class="qno">第 5 题</span></div>
+<div class="qstem">按照统计学领域划分，大数据分析方法可以划分为<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">描述性分析、探索性分析、验证性分析</span></p><div class="exp">按统计学分支划分的三类：描述性分析（发生了什么，用统计量刻画分布与特征）、探索性分析（数据里有什么规律，侧重可视化与假设发现）、验证性分析（检验某个假设是否成立）。★ 与单选 6.1 的「按任务难度与价值」四分类是两套体系，只看题干问的是哪个划分维度。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 6.5</span></div><span class="qno">第 6 题</span></div>
+<div class="qstem">按指标变量的性质划分，时间序列可以分为<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">确定性时间序列、随机性时间序列</span></p><div class="exp">确定性时间序列的指标值有确定规律，可用函数刻画（趋势 + 周期 + 季节模型）；随机性时间序列的规律被随机因素掩盖，需用统计方法提取趋势与周期。★ 与单选 6.7、6.8 的时期/时点、季节变动属于另一组分类，别混。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 6.6</span></div><span class="qno">第 7 题</span></div>
+<div class="qstem">人工神经网络包含三个层次，分别为<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">前馈神经网络、反馈神经网络、自组织神经网络</span></p><div class="exp">前馈（信息单向，如 BP 网络）、反馈（含反馈回路，如 Hopfield 网络）、自组织（无监督竞争学习，权重自动调整，如 SOM）。★ 判别标准：信息流是否单向、是否有反馈回路、是否需要外部监督信号。</div></div></details>
+</div></div>
+</section>
+
+<section class="block">
+<h2>数据挖掘三道综合大题（Apriori · 决策树 · K-means）</h2>
+<p>本章对应提纲第 6 章第 2 项「关联规则、分类与预测、聚类」，三道大题均取自《第六章 数据挖据方法练习题》第 1—3 题，参考解答取自其配套的参考答案。三道题都是计算题——拉开分差的不是灵感，而是流程是否清楚、每一步的数字是否算得准。下面每题按「题目 → 解题思路 → 逐步计算 → 结论与延伸」四步展开。</p>
+</section>
+
+<section class="block bigq" id="apriori">
+<div class="bighead"><span class="kicker">综合题 1</span><h2>关联规则：Apriori 算法</h2></div>
+<div class="bigtag">题目来源：《第六章 数据挖据方法练习题》第 1 题　|　考查点：连接 + 剪枝、支持度计数、候选项集与频繁项集</div>
+
+<h3><span class="n">1</span>题目与原始数据</h3>
+<div class="qtext">
+<p>已知购物篮数据如表 1 所示，设最小支持度计数阈值为 2/5，请利用 Apriori 算法生成频繁项集，完成以下任务：</p>
+<ol>
+<li>写出计算过程中所有的候选 1 项集和频繁 1 项集；</li>
+<li>写出计算过程中所有的候选 2 项集和频繁 2 项集；</li>
+<li>写出所有的候选 3 项集和频繁 3 项集。</li>
+</ol>
+</div>
+<div class="tblcap">表 1　某超市的购买记录</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>交易号码</th><th>商品</th></tr></thead>
+<tbody>
+<tr><td class="l">0</td><td>牛奶、面包</td></tr>
+<tr><td class="l">1</td><td>面包、尿布、啤酒、香肠</td></tr>
+<tr><td class="l">2</td><td>牛奶、尿布、啤酒、可乐</td></tr>
+<tr><td class="l">3</td><td>面包、牛奶、尿布、啤酒</td></tr>
+<tr><td class="l">4</td><td>面包、牛奶、尿布、可乐</td></tr>
+</tbody></table></div>
+<p>解题前先把商品编号化：<strong>牛奶 = 1、面包 = 2、尿布 = 3、啤酒 = 4、香肠 = 5、可乐 = 6</strong>。于是 5 条交易可写成集合形式：T0 = {1,2}、T1 = {2,3,4,5}、T2 = {1,3,4,6}、T3 = {1,2,3,4}、T4 = {1,2,3,6}。</p>
+
+<h3><span class="n">2</span>解题思路：Apriori 的四步循环</h3>
+<p>Apriori 的骨架是「扫描数据库 → 生成候选 → 剪枝 → 再扫描」的循环，每一轮做两件事：</p>
+<p><strong>① 连接步（由 L<sub>k−1</sub> 生成候选集 C<sub>k</sub>）。</strong>把上一轮的频繁项集自连接：连接规则是「前 k−2 项相同、最后一项不同」，且参与连接的项集必须都来自 L<sub>k−1</sub>。</p>
+<p><strong>② 剪枝步（由 C<sub>k</sub> 得到频繁集 L<sub>k</sub>）。</strong>扫描数据库统计每个候选项集的支持度计数，小于最小支持度阈值的直接淘汰；同时利用 Apriori 性质——<em>频繁项集的所有子集必是频繁的</em>——若候选集的某个 (k−1) 子集不在 L<sub>k−1</sub> 中，该候选集一定不频繁，可直接删去。</p>
+<div class="qnote"><b>阈值换算（最易出错的第一步）：</b>最小支持度计数阈值 = 2/5，含义是「包含该项集的交易数 ≥ 2」。5 条交易中出现 2 次，支持度就是 2/5 = 0.4。答题时支持度统一写成「计数/5」的形式，与参考答案对齐。</div>
+<p><b>手算技巧：</b>列出候选项集后，拿每一条交易逐项打勾计数，再按计数大小排列着写；一项集先算全，后面的二项集、三项集只需在上一轮频繁项内组合，不会漏项。</p>
+
+<h3><span class="n">3</span>逐步计算</h3>
+<h4>第 1 轮　候选 1 项集 C₁ → 频繁 1 项集 L₁</h4>
+<div class="tblcap">表 1-1　候选 1 项集扫描结果</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>候选 1 项集</th><th>支持度计数</th><th>支持度</th><th>判定（阈值 ≥ 2）</th></tr></thead>
+<tbody>
+<tr><td>{1}</td><td>4</td><td>4/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{2}</td><td>4</td><td>4/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{3}</td><td>4</td><td>4/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{4}</td><td>3</td><td>3/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{5}</td><td>1</td><td>1/5</td><td><span class="no">淘汰（剪枝）</span></td></tr>
+<tr><td>{6}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+</tbody></table></div>
+<p>香肠（编号 5）只出现在交易 1 中，计数 1 &lt; 2，被剪枝淘汰，后续各轮不再出现。于是：</p>
+<div class="formula">L₁ = {{1}: 4, {2}: 4, {3}: 4, {4}: 3, {6}: 2}　<span class="cond">（共 5 个频繁 1 项集）</span></div>
+
+<h4>第 2 轮　由 L₁ 连接生成 C₂，扫描计数得 L₂</h4>
+<p>对 L₁ 的 5 个项集两两组合，共 C(5,2) = 10 个候选 2 项集：</p>
+<div class="tblcap">表 1-2　候选 2 项集扫描结果</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>候选 2 项集</th><th>支持度计数</th><th>支持度</th><th>判定（阈值 ≥ 2）</th></tr></thead>
+<tbody>
+<tr><td>{1,2}</td><td>3</td><td>3/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{1,3}</td><td>3</td><td>3/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{1,4}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{1,6}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{2,3}</td><td>3</td><td>3/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{2,4}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{2,6}</td><td>1</td><td>1/5</td><td><span class="no">淘汰</span></td></tr>
+<tr><td>{3,4}</td><td>3</td><td>3/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{3,6}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{4,6}</td><td>1</td><td>1/5</td><td><span class="no">淘汰</span></td></tr>
+</tbody></table></div>
+<p>{2,6} 与 {4,6} 的计数均为 1，被淘汰；其余 8 个保留：</p>
+<div class="formula">L₂ = {{1,2}: 3, {1,3}: 3, {1,4}: 2, {1,6}: 2, {2,3}: 3, {2,4}: 2, {3,4}: 3, {3,6}: 2}　<span class="cond">（共 8 个）</span></div>
+
+<h4>第 3 轮　由 L₂ 连接生成 C₃（先剪枝再计数），得 L₃</h4>
+<p>连接时要求「前两项相同」：{1,2} 与 {1,3} 连接得 {1,2,3}，{1,2} 与 {1,4} 得 {1,2,4}，{1,3} 与 {1,4} 得 {1,3,4}，{1,3} 与 {1,6} 得 {1,3,6}，{2,3} 与 {2,4} 得 {2,3,4}。像 {1,2,6}、{1,4,6}、{3,4,6} 等候选，因为它的子集 {2,6}、{4,6} 不在 L₂ 中，按 Apriori 性质直接剪掉，不必再扫描。保留下的 5 个候选为：</p>
+<div class="tblcap">表 1-3　候选 3 项集扫描结果</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>候选 3 项集</th><th>支持度计数</th><th>支持度</th><th>判定（阈值 ≥ 2）</th></tr></thead>
+<tbody>
+<tr><td>{1,2,3}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{1,2,4}</td><td>1</td><td>1/5</td><td><span class="no">淘汰</span></td></tr>
+<tr><td>{1,3,4}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{1,3,6}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+<tr><td>{2,3,4}</td><td>2</td><td>2/5</td><td><span class="yes">保留</span></td></tr>
+</tbody></table></div>
+<p>{1,2,4} 只出现在交易 3 中，计数 1，淘汰；其余 4 个保留：</p>
+<div class="formula">L₃ = {{1,2,3}: 2, {1,3,4}: 2, {1,3,6}: 2, {2,3,4}: 2}　<span class="cond">（共 4 个）</span></div>
+<p>再往下一轮，由 L₃ 无法再接出满足「前两项相同」的候选 4 项集（{1,2,3} 与 {1,3,4} 的前两项不同），算法结束。</p>
+
+<h3><span class="n">4</span>结论与延伸</h3>
+<div class="okbox">
+<p><b>标准答案（按题目三问作答）</b></p>
+<p>（1）候选 1 项集 C₁ = {{1},{2},{3},{4},{5},{6}}；频繁 1 项集 L₁ = {{1},{2},{3},{4},{6}}。</p>
+<p>（2）候选 2 项集 C₂ = {{1,2},{1,3},{1,4},{1,6},{2,3},{2,4},{2,6},{3,4},{3,6},{4,6}}；频繁 2 项集 L₂ = {{1,2},{1,3},{1,4},{1,6},{2,3},{2,4},{3,4},{3,6}}。</p>
+<p>（3）候选 3 项集 C₃ = {{1,2,3},{1,2,4},{1,3,4},{1,3,6},{2,3,4}}；频繁 3 项集 L₃ = {{1,2,3},{1,3,4},{1,3,6},{2,3,4}}。</p>
+<p><span class="cond" style="font-size:13px;color:#57534e">答题时把支持度计数（: 后面的数字）一并写上，更稳妥。</span></p>
+</div>
+<h4>延伸：由频繁项集导出强关联规则（阅卷常加问）</h4>
+<div class="formula">支持度 s(X → Y) = σ(X ∪ Y) / |D|　　置信度 c(X → Y) = σ(X ∪ Y) / σ(X)</div>
+<div class="tblcap">表 1-4　由频繁项集导出的部分关联规则</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>关联规则</th><th>支持度</th><th>置信度</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td class="l">啤酒 → 尿布</td><td>3/5</td><td>3/3 = <span class="yes">100%</span></td><td>买啤酒的 3 条交易都买了尿布，置信度最高</td></tr>
+<tr><td class="l">可乐 → 牛奶</td><td>2/5</td><td>2/2 = <span class="yes">100%</span></td><td>可乐仅出现 2 次，且都伴随牛奶</td></tr>
+<tr><td class="l">牛奶、啤酒 → 尿布</td><td>2/5</td><td>2/2 = <span class="yes">100%</span></td><td>由频繁 3 项集 {1,3,4} 导出</td></tr>
+<tr><td class="l">尿布 → 啤酒</td><td>3/5</td><td>3/4 = 75%</td><td>反方向置信度下降，说明规则有方向性</td></tr>
+</tbody></table></div>
+<p>结论：强关联规则需同时满足最小支持度与最小置信度阈值；本例中「啤酒 → 尿布」支持度最高（3/5）且置信度 100%，超市可据此做货架关联陈列与组合促销。</p>
+</section>
+
+<section class="block bigq" id="tree">
+<div class="bighead"><span class="kicker">综合题 2</span><h2>分类：决策树（信息增益）</h2></div>
+<div class="bigtag">题目来源：《第六章 数据挖据方法练习题》第 2 题　|　考查点：信息熵、条件熵、信息增益、分裂节点选择</div>
+
+<h3><span class="n">1</span>题目与原始数据</h3>
+<div class="qtext">
+<p>给定天气数据集如表 2 所示，请完成以下任务：</p>
+<ol>
+<li>计算未分区前类别（class）属性的信息熵；</li>
+<li>分别计算四个非类别属性的信息熵，以及分别按照它们进行划分后的信息增益，确定分裂节点。</li>
+</ol>
+</div>
+<div class="tblcap">表 2　打网球与天气情况的数据集（10 个实例，6 个 Yes、4 个 No）</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>序号</th><th>Outlook</th><th>Temperature</th><th>Humidity</th><th>Windy</th><th>Class</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Sunny</td><td>Hot</td><td>High</td><td>Weak</td><td>No</td></tr>
+<tr><td>2</td><td>Sunny</td><td>Hot</td><td>High</td><td>Strong</td><td>No</td></tr>
+<tr><td>3</td><td>Overcast</td><td>Hot</td><td>High</td><td>Weak</td><td>Yes</td></tr>
+<tr><td>4</td><td>Rain</td><td>Mild</td><td>High</td><td>Weak</td><td>Yes</td></tr>
+<tr><td>5</td><td>Rain</td><td>Cool</td><td>Normal</td><td>Weak</td><td>No</td></tr>
+<tr><td>6</td><td>Rain</td><td>Cool</td><td>Normal</td><td>Strong</td><td>No</td></tr>
+<tr><td>7</td><td>Overcast</td><td>Cool</td><td>Normal</td><td>Strong</td><td>Yes</td></tr>
+<tr><td>8</td><td>Sunny</td><td>Mild</td><td>High</td><td>Weak</td><td>Yes</td></tr>
+<tr><td>9</td><td>Sunny</td><td>Cool</td><td>Normal</td><td>Weak</td><td>Yes</td></tr>
+<tr><td>10</td><td>Rain</td><td>Mild</td><td>Normal</td><td>Weak</td><td>Yes</td></tr>
+</tbody></table></div>
+<p>表中非类别属性有 4 个：Outlook、Temperature、Humidity、Windy；类别属性为 Class（取值 Yes / No）。</p>
+
+<h3><span class="n">2</span>解题思路：信息增益的三步法</h3>
+<p>决策树（ID3）的核心判据是信息增益。任何一道决策树计算题都按下面三步走：</p>
+<ol class="steplist">
+<li><strong>算总熵 E(S)</strong>（未分区时类别属性的信息熵）：
+<div class="formula">E(S) = − Σ<sub>i</sub> p<sub>i</sub> log₂ p<sub>i</sub>，其中 p<sub>i</sub> = |C<sub>i</sub>| / |S|</div></li>
+<li><strong>算条件熵 E(S|A)</strong>（按属性 A 划分后的加权平均熵）：
+<div class="formula">E(S|A) = Σ<sub>v</sub> (|S<sub>v</sub>| / |S|) · H(S<sub>v</sub>)，　H(S<sub>v</sub>) = − Σ<sub>i</sub> p<sub>vi</sub> log₂ p<sub>vi</sub></div>
+其中 S<sub>v</sub> 是属性 A 取值为 v 的子集；某个分支上若所有样本属于同一类，则 H(S<sub>v</sub>) = 0（纯节点，不用再算）。</li>
+<li><strong>算信息增益并取最大</strong>：
+<div class="formula">G(S, A) = E(S) − E(S|A)</div>
+G 越大，说明按 A 划分后「不确定性下降」越多，A 越适合做分裂节点。（若出现并列，按属性在表中出现的顺序取先者。）</li>
+</ol>
+
+<h3><span class="n">3</span>逐步计算</h3>
+<h4>（1）未分区前类别属性的信息熵</h4>
+<p>10 个实例中 6 个属于 Yes 类、4 个属于 No 类，因此：</p>
+<div class="formula">E(S) = − (6/10)·log₂(6/10) − (4/10)·log₂(4/10) = 0.971</div>
+<p class="cond">（记作 E(S) = − (3/5)log₂(3/5) − (2/5)log₂(2/5) = 0.971，两种写法等价。）</p>
+
+<h4>（2）四个非类别属性的条件熵与信息增益</h4>
+<p><strong>① Outlook 属性。</strong>Sunny 4 条（2 Yes / 2 No，H = 1）、Overcast 2 条（2 Yes，H = 0）、Rain 4 条（2 Yes / 2 No，H = 1）：</p>
+<div class="formula">E(S|Outlook) = (4/10)×1 + (2/10)×0 + (4/10)×1 = 0.8</div>
+<div class="formula">G(S, Outlook) = E(S) − E(S|Outlook) = 0.971 − 0.8 = 0.171</div>
+
+<p><strong>② Temperature 属性。</strong>Hot 3 条（1 Yes / 2 No，H = 0.918）、Mild 3 条（3 Yes，H = 0）、Cool 4 条（2 Yes / 2 No，H = 1）：</p>
+<div class="formula">E(S|Temperature) = (3/10)×0.918 + (3/10)×0 + (4/10)×1 = 0.676</div>
+<div class="formula">G(S, Temperature) = 0.971 − 0.676 = 0.295</div>
+
+<p><strong>③ Humidity 属性。</strong>High 5 条（3 Yes / 2 No，H = 0.971）、Normal 5 条（3 Yes / 2 No，H = 0.971）：</p>
+<div class="formula">E(S|Humidity) = (5/10)×0.971 + (5/10)×0.971 = 0.971</div>
+<div class="formula">G(S, Humidity) = 0.971 − 0.971 = 0</div>
+<p>两分支的类别比例完全一样，按 Humidity 划分没有带来任何信息，增益为 0。</p>
+
+<p><strong>④ Windy 属性。</strong>Weak 7 条（5 Yes / 2 No，H = 0.865）、Strong 3 条（1 Yes / 2 No，H = 0.918）：</p>
+<div class="formula">E(S|Windy) = (7/10)×0.865 + (3/10)×0.918 = 0.88</div>
+<div class="formula">G(S, Windy) = 0.971 − 0.88 = 0.091</div>
+
+<h4>（3）四个属性增益汇总与分裂节点</h4>
+<div class="tblcap">表 2-1　四个非类别属性的条件熵与信息增益</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>属性 A</th><th>取值划分（分支内类别分布）</th><th>条件熵 E(S|A)</th><th>信息增益 G(S,A)</th></tr></thead>
+<tbody>
+<tr><td class="l">Outlook</td><td>Sunny（2 Yes / 2 No，H = 1）；Overcast（2 Yes，H = 0）；Rain（2 Yes / 2 No，H = 1）</td><td>0.8</td><td><b>0.171</b></td></tr>
+<tr><td class="l">Temperature</td><td>Hot（1 Yes / 2 No，H = 0.918）；Mild（3 Yes，H = 0）；Cool（2 Yes / 2 No，H = 1）</td><td>0.676</td><td><b>0.295</b></td></tr>
+<tr><td class="l">Humidity</td><td>High（3 Yes / 2 No，H = 0.971）；Normal（3 Yes / 2 No，H = 0.971）</td><td>0.971</td><td>0</td></tr>
+<tr><td class="l">Windy</td><td>Weak（5 Yes / 2 No，H = 0.865）；Strong（1 Yes / 2 No，H = 0.918）</td><td>0.88</td><td>0.091</td></tr>
+</tbody></table></div>
+<div class="okbox">
+<p><b>结论：</b>四个属性中 Temperature 的信息增益最大（0.295），因此<strong>取最大信息增益的属性 Temperature 作为分裂节点</strong>。</p>
+<p>顺序为：Temperature（0.295）&gt; Outlook（0.171）&gt; Windy（0.091）&gt; Humidity（0）。</p>
+</div>
+
+<h3><span class="n">4</span>延伸：按 Temperature 继续划分得到的完整决策树</h3>
+<p>对划分后的各个子树重复同一套「算熵 → 算增益 → 取最大」流程，可得到整棵树（题目只要求到根节点，以下作为延伸）：</p>
+<ul>
+<li><b>Temperature = Hot</b>（样本 1、2、3）：E = 0.918。Outlook 的条件熵为 0（Sunny 两个均 No、Overcast 一个 Yes），Windy 的条件熵也为 0，两者增益并列 0.918，按属性出现顺序取 Outlook：Sunny → No，Overcast → Yes。</li>
+<li><b>Temperature = Mild</b>（样本 4、8、10）：全部为 Yes，E = 0 → 纯节点，直接判 Yes。</li>
+<li><b>Temperature = Cool</b>（样本 5、6、7、9）：2 Yes / 2 No，E = 1。按 Outlook 划分条件熵为 0（Sunny → Yes、Overcast → Yes、Rain 两个均 No），增益 1 最大，取 Outlook：Sunny → Yes，Overcast → Yes，Rain → No。</li>
+</ul>
+<div class="qnote"><b>易错提醒：</b>「条件熵」是按子集样本数加权后的平均值，不是各分支熵直接相加；纯节点熵为 0，对应分式的系数仍要写出来（如 (2/10)×0），这样过程分才全。最后一定要写出「取最大信息增益的属性 X 作为分裂节点」这句结论。</div>
+</section>
+
+<section class="block bigq" id="kmeans">
+<div class="bighead"><span class="kicker">综合题 3</span><h2>聚类：K-means 算法</h2></div>
+<div class="bigtag">题目来源：《第六章 数据挖据方法练习题》第 3 题　|　考查点：欧几里得距离、样本分配、簇中心更新、收敛判定</div>
+
+<h3><span class="n">1</span>题目与原始数据</h3>
+<div class="qtext">
+<p>假设数据挖掘的任务是将以下 8 个样本点（用 (x, y) 代表位置）聚类为 3 个簇，8 个样本点分布如图 1 所示，具体为 P1(2, 10)、P2(2, 4)、P3(8, 4)、P4(5, 8)、P5(7, 5)、P6(7, 3)、P7(1, 2)、P8(4, 9)。假设选择 P1、P4 和 P7 作为每个簇的初始化中心，并使用 K-means 算法进行聚类，距离函数采用欧几里得距离。请完成以下任务：</p>
+<ol>
+<li>计算在第一次迭代执行后每个簇的中心以及所包含的对象；</li>
+<li>计算聚类结束后每个簇的中心及每个簇包含的对象。</li>
+</ol>
+</div>
+<div class="figwrap"><img src="assets/img-kmeans.png" alt="8 个样本点的分布图" width="436" height="369"><div class="figcap">图 1　8 个样本点（P1—P8）的分布</div></div>
+
+<h3><span class="n">2</span>解题思路：K-means 的「分配—更新」循环</h3>
+<p>K-means 的每一次迭代只做两件事，循环执行直到簇中心不再变化：</p>
+<ol class="steplist">
+<li><strong>分配步</strong>：计算每个样本点到 3 个当前簇中心的欧几里得距离，把样本划入距离最近的簇：
+<div class="formula">d(P, C) = √[ (x<sub>P</sub> − x<sub>C</sub>)² + (y<sub>P</sub> − y<sub>C</sub>)² ]</div></li>
+<li><strong>更新步</strong>：把每个簇的新中心取为该簇内所有样本坐标的算术平均值（质心）：
+<div class="formula">C<sub>j</sub> = ( (1/|S<sub>j</sub>|) Σ x<sub>i</sub>, (1/|S<sub>j</sub>|) Σ y<sub>i</sub> )，S<sub>j</sub> 为第 j 个簇的样本集合</div></li>
+<li><strong>收敛判定</strong>：若某次迭代后所有样本的归属与中心都不再改变，则算法收敛，聚类结束。</li>
+</ol>
+
+<h3><span class="n">3</span>逐步计算</h3>
+<h4>第 1 次迭代（初始中心：C₁ = P1(2, 10)、C₂ = P4(5, 8)、C₃ = P7(1, 2)）</h4>
+<div class="tblcap">表 3-1　第 1 次迭代的距离计算与分配结果（距离保留两位小数）</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>样本点</th><th>到 C₁(2,10)</th><th>到 C₂(5,8)</th><th>到 C₃(1,2)</th><th>最近中心 → 分配</th></tr></thead>
+<tbody>
+<tr><td>P1(2, 10)</td><td>0</td><td>3.61</td><td>8.06</td><td>C₁（初始中心）</td></tr>
+<tr><td>P2(2, 4)</td><td>6.00</td><td>5.00</td><td>2.24</td><td>C₃</td></tr>
+<tr><td>P3(8, 4)</td><td>8.49</td><td>5.00</td><td>7.28</td><td>C₂</td></tr>
+<tr><td>P4(5, 8)</td><td>3.61</td><td>0</td><td>7.21</td><td>C₂（初始中心）</td></tr>
+<tr><td>P5(7, 5)</td><td>7.07</td><td>3.61</td><td>6.71</td><td>C₂</td></tr>
+<tr><td>P6(7, 3)</td><td>8.60</td><td>5.39</td><td>6.08</td><td>C₂</td></tr>
+<tr><td>P7(1, 2)</td><td>8.06</td><td>7.21</td><td>0</td><td>C₃（初始中心）</td></tr>
+<tr><td>P8(4, 9)</td><td>2.24</td><td>1.41</td><td>7.62</td><td>C₂</td></tr>
+</tbody></table></div>
+<p>分配完毕，各簇样本为 C₁ = {P1}、C₂ = {P3, P4, P5, P6, P8}、C₃ = {P2, P7}，接着更新中心：</p>
+<div class="formula">C₁ = {P1} → 中心 (2, 10)</div>
+<div class="formula">C₂ = {P3, P4, P5, P6, P8} → ((8+5+7+7+4)/5, (4+8+5+3+9)/5) = (31/5, 29/5) = (6.2, 5.8)</div>
+<div class="formula">C₃ = {P2, P7} → ((2+1)/2, (4+2)/2) = (1.5, 3)</div>
+
+<h4>第 2—4 次迭代与收敛</h4>
+<p>以第 1 次迭代得到的三个新中心重复「算距离 → 分配 → 更新中心」：</p>
+<p><b>第 2 次迭代</b>（中心 (2,10)、(6.2,5.8)、(1.5,3)）：P8 改投 C₁（到 C₁ 2.24 &lt; 到 C₂ 3.88），其余归属不变，于是</p>
+<div class="formula">C₁ = {P1, P8} → ((2+4)/2, (10+9)/2) = (3, 9.5)</div>
+<div class="formula">C₂ = {P3, P4, P5, P6} → ((8+5+7+7)/4, (4+8+5+3)/4) = (27/4, 20/4) = (6.75, 5)</div>
+<div class="formula">C₃ = {P2, P7} → (1.5, 3)（未变）</div>
+<p><b>第 3 次迭代</b>（中心 (3,9.5)、(6.75,5)、(1.5,3)）：P4 改投 C₁（到 C₁ 2.5 &lt; 到 C₂ 3.47），其余不变，于是</p>
+<div class="formula">C₁ = {P1, P4, P8} → ((2+5+4)/3, (10+8+9)/3) = (11/3, 9)</div>
+<div class="formula">C₂ = {P3, P5, P6} → ((8+7+7)/3, (4+5+3)/3) = (22/3, 4)</div>
+<div class="formula">C₃ = {P2, P7} → (1.5, 3)（未变）</div>
+<p><b>第 4 次迭代</b>（中心 (11/3,9)、(22/3,4)、(1.5,3)）：分配结果与第 3 次迭代完全相同，新算出的中心仍为 (11/3, 9)、(22/3, 4)、(1.5, 3)，中心不再变化 → <b>算法收敛，聚类结束</b>。</p>
+<div class="tblcap">表 3-2　四次迭代的分配与中心变化汇总</div>
+<div class="tablewrap"><table class="dtable">
+<thead><tr><th>迭代</th><th>C₁ 对象</th><th>C₁ 中心</th><th>C₂ 对象</th><th>C₂ 中心</th><th>C₃ 对象</th><th>C₃ 中心</th></tr></thead>
+<tbody>
+<tr><td>初始</td><td>—</td><td>P1 (2, 10)</td><td>—</td><td>P4 (5, 8)</td><td>—</td><td>P7 (1, 2)</td></tr>
+<tr><td>第 1 次</td><td>P1</td><td>(2, 10)</td><td>P3、P4、P5、P6、P8</td><td>(6.2, 5.8)<br>= (31/5, 29/5)</td><td>P2、P7</td><td>(1.5, 3)</td></tr>
+<tr><td>第 2 次</td><td>P1、P8</td><td>(3, 9.5)</td><td>P3、P4、P5、P6</td><td>(6.75, 5)<br>= (27/4, 5)</td><td>P2、P7</td><td>(1.5, 3)<br>（未变）</td></tr>
+<tr><td>第 3 次</td><td>P1、P4、P8</td><td>(11/3, 9)</td><td>P3、P5、P6</td><td>(22/3, 4)</td><td>P2、P7</td><td>(1.5, 3)<br>（未变）</td></tr>
+<tr><td>第 4 次</td><td>同第 3 次</td><td>不再变化</td><td>同第 3 次</td><td>不再变化</td><td>P2、P7</td><td>(1.5, 3)<br>→ 收敛</td></tr>
+</tbody></table></div>
+
+<h3><span class="n">4</span>结论与延伸</h3>
+<div class="okbox">
+<p><b>（1）第一次迭代执行后：</b></p>
+<p>① 簇 C₁ 的样本点为 P1，中心为 (2, 10)；</p>
+<p>② 簇 C₂ 的样本点为 P3、P4、P5、P6、P8，中心为 (6.2, 5.8)；</p>
+<p>③ 簇 C₃ 的样本点为 P2、P7，中心为 (1.5, 3)。</p>
+<p><b>（2）聚类结束后：</b></p>
+<p>① 簇 C₁ 的样本点为 P1、P4、P8，中心为 (11/3, 9)；</p>
+<p>② 簇 C₂ 的样本点为 P3、P5、P6，中心为 (22/3, 4)；</p>
+<p>③ 簇 C₃ 的样本点为 P2、P7，中心为 (1.5, 3)。</p>
+</div>
+<div class="qnote"><b>易错提醒：</b>第（1）问问的是「第一次迭代执行后」，即已经完成分配并更新过中心的状态——此时 C₂ 的中心是 (6.2, 5.8)，不是初始中心 P4(5, 8)，只写初始中心会丢分。第（2）问的最终中心写成 (11/3, 9)、(22/3, 4) 最好，写成小数 (3.67, 9)、(7.33, 4) 也认可；第 (1.5, 3) 别漏写括号。每次迭代都要对照「分配 → 更新」两步，并说明第 4 次结果未变才收敛。</div>
+<h4>延伸：K-means 的性质与局限</h4>
+<ul>
+<li>K-means 属于无监督学习中的划分式聚类算法，目标是最小化簇内平方和（SSE 类目标函数），需要事先给定簇数 k。</li>
+<li>对初始质心敏感：不同的初始化可能收敛到不同的局部最优，因此实践中常用多次随机初始化取最优（k-means++）。</li>
+<li>只能发现球形、大小相近的簇，对细长形状或大小悬殊的簇效果差，可改用 DBSCAN、谱聚类等方法。</li>
+<li>本题共迭代 4 次才收敛；考试时间紧时，可先只列距离表与分配结果，再写中心公式，但每一步的「簇内对象 + 中心坐标」都不能省。</li>
+</ul>
+</section>
+
+<section class="block">
+<h2>三道大题通用解题模板速查</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>题型</th><th>第一步</th><th>第二步</th><th>第三步</th><th>结论句（照写）</th></tr></thead>
+<tbody>
+<tr><td>关联规则 Apriori</td><td>商品编号化，扫描得 1 项集支持度计数 → L₁</td><td>L<sub>k−1</sub> 自连接得 C<sub>k</sub>，并用 Apriori 性质剪枝</td><td>扫描数据库统计计数，删去小于阈值的候选项得 L<sub>k</sub></td><td>「写出 C₁/L₁、C₂/L₂、C₃/L₃」，每项带支持度计数</td></tr>
+<tr><td>分类 决策树</td><td>由类别分布算总熵 E(S)</td><td>逐属性划分，算各分支熵并按样本数加权得 E(S|A)</td><td>G(S,A) = E(S) − E(S|A)，比较四个增益取最大</td><td>「取最大信息增益的属性 X 作为分裂节点」</td></tr>
+<tr><td>聚类 K-means</td><td>列出初始中心</td><td>算每个样本到各中心的距离，划入最近簇</td><td>簇内坐标取算术平均得新中心，重复至中心不再变化</td><td>「聚类结束，每个簇的中心及包含的对象为……」</td></tr>
+</tbody></table></div>
+</section>
+<nav class="chapnav"><a class="prev" href="topic-05.html">← 上一章：第5章 大数据的存储与处理</a><a class="next" href="topic-07.html">下一章：大数据可视化 →</a></nav>
+</main>
+<footer class="footer">《数据科学导论》复习提纲 · 练习题分类解析 · 整理于 2026</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

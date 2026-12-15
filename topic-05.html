@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第5章 大数据的存储与处理 · 数据科学导论考点复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">数据科学导论 · 考点分类整理</a>
+  <nav class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">速查表</a><a href="index.html#route">复习路线</a></nav>
+</header>
+<div class="tabs"><a class="tab" href="topic-01.html">1</a>
+<a class="tab" href="topic-02.html">2</a>
+<a class="tab" href="topic-03.html">3</a>
+<a class="tab" href="topic-04.html">4</a>
+<a class="tab active" href="topic-05.html">5</a>
+<a class="tab" href="topic-06.html">6</a>
+<a class="tab" href="topic-07.html">7</a>
+<a class="tab" href="topic-08.html">8</a></div>
+<main class="wrap">
+<section class="chapter-head"><span class="chapnum">05</span><h1>第5章 大数据的存储与处理</h1></section>
+<p class="chapter-desc">分布式文件系统的三部分组成、NoSQL 四种存储方式与特点、数据仓库的特征/组成/逻辑模型、Hadoop 两大核心与 MapReduce 五步流程。「不包括」类单选题集中在本章。</p>
+<section class="block"><h2>考点讲解</h2>
+
+<p><strong>1. 分布式文件系统。</strong>文件系统由三部分组成：文件系统的接口、对对象操作和管理的软件集合、对象及属性。HDFS 是 Hadoop 的分布式文件系统，采用主从结构（NameNode / DataNode），数据分块并以多副本存储。</p>
+<p><strong>2. NoSQL 数据库。</strong>四种主要存储方式：键值式（Redis）、文档式（MongoDB）、列式（HBase、Cassandra）、图形式（Neo4j）。特点：灵活的数据模型、弹性的横向扩展性、遵循 BASE（基本可用、柔性状态、最终一致）、极高的并发读写性能、与关系型数据库互补。</p>
+<p><strong>3. 数据仓库。</strong>特征：面向主题、集成的、时变的、非易失性的。组成：数据仓库（本体）、ETL 工具、元数据、访问工具、数据集市、数据仓库管理系统。逻辑模型：星形模型、雪花形模型、事实星座模型。</p>
+<p><strong>4. Hadoop 处理框架。</strong>两大核心：HDFS 与 MapReduce（YARN 负责资源调度）。MapReduce 作业流程：输入分片（Split）→ Map 阶段 → Shuffle 阶段 → Reduce 阶段 → 结果输出。</p>
+<p><strong>5. OLAP 多维分析操作。</strong>钻取（上卷 / 下钻）、切片、切块、旋转。</p>
+
+</section>
+<section class="block"><h2>做题技巧</h2>
+<ol class="tips"><li>五个高频「不包括」题：NoSQL 没有「行式存储」；数据仓库特征没有「面向过程」（应是面向主题）；数据仓库逻辑模型没有「关系型模式」；Hadoop 两大核心不含 YARN、Spark；散点图基本类型不含「复合散点图」（第 8 章）。</li><li>填空 5.1 三个空按「接口 — 软件集合 — 对象及属性」的顺序写，第三个空不是笼统的「文件」。</li><li>数据仓库六个组成部分：数据本体 + 加工工具（ETL）+ 描述信息（元数据）+ 使用接口（访问工具）+ 轻量副本（数据集市）+ 管理平台（数据仓库管理系统）。</li><li>MapReduce 五步按数据流动顺序写：分片 → Map → Shuffle → Reduce → 输出；Shuffle 是「按 key 分区、排序、合并」。</li><li>OLAP 四操作记「钻、切、块、转」：钻取变粒度、切片选一个维取值、切块选多个维取值、旋转换维的方向。</li></ol>
+</section>
+<section class="block"><h2>选择题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 5.2</span></div><span class="qno">第 1 题</span></div>
+<div class="qstem">NoSQL 数据库的存储方式不包括（　）。</div><ul class="opts"><li><span class="optkey">A</span>键值式存储</li><li><span class="optkey">B</span>文档式存储</li><li><span class="optkey">C</span>行式存储</li><li><span class="optkey">D</span>图形式存储</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">C</span></p><div class="exp">NoSQL 的四种主要存储方式是键值式、文档式、列式、图形式存储；「行式存储」是关系型数据库的存储形态，故选 C。★ 列式存储（HBase、Cassandra）才是 NoSQL 的第三种。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 5.3</span></div><span class="qno">第 2 题</span></div>
+<div class="qstem">数据仓库的基本特征不包括（　）。</div><ul class="opts"><li><span class="optkey">A</span>面向过程的</li><li><span class="optkey">B</span>集成的</li><li><span class="optkey">C</span>时变的</li><li><span class="optkey">D</span>非易失性的</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">A</span></p><div class="exp">数据仓库的四个基本特征是面向主题的、集成的、时变的、非易失性的。「面向过程」面向的是业务处理流程，与「面向主题」相对，故选 A。★ 关键词：主题 vs 过程。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 5.4</span></div><span class="qno">第 3 题</span></div>
+<div class="qstem">数据仓库的逻辑模型不包括（　）。</div><ul class="opts"><li><span class="optkey">A</span>事实星座模型</li><li><span class="optkey">B</span>星形模式</li><li><span class="optkey">C</span>关系型模式</li><li><span class="optkey">D</span>雪花型模式</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">C</span></p><div class="exp">数据仓库的逻辑模型有星形模式、雪花型模式、事实星座模型三种；「关系型模式」是数据库的通用逻辑模型，不属于数据仓库专门的逻辑模型划分，故选 C。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 5.5</span></div><span class="qno">第 4 题</span></div>
+<div class="qstem">Hadoop 的两大核心是（　）。</div><ul class="opts"><li><span class="optkey">A</span>HDFS 和 MapReduce</li><li><span class="optkey">B</span>HDFS 和 YARN</li><li><span class="optkey">C</span>Spark 和 MapReduce</li><li><span class="optkey">D</span>MLlib 和 Hive</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">A</span></p><div class="exp">Hadoop 的两大核心组件是分布式文件系统 HDFS 与分布式计算框架 MapReduce，故选 A。★ YARN 是资源调度组件、Spark 是新一代计算引擎、Hive 是数据仓库工具，都不属于「两大核心」。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>填空题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 5.1</span></div><span class="qno">第 5 题</span></div>
+<div class="qstem">文件系统主要由三个部分组成，分别是：<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">文件系统的接口、对对象操作和管理的软件集合、对象及属性</span></p><div class="exp">文件系统三要素：对外接口（用户和程序怎样访问文件）、管理文件与目录的软件集合、文件与目录对象的属性描述。★ 三个空对应「接口 — 软件 — 对象及属性」，注意第三空不是笼统的「文件」。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 5.2</span></div><span class="qno">第 6 题</span></div>
+<div class="qstem">NoSQL 数据库的主要存储方式有<u>　　</u>、<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">键值式存储、文档式存储、列式存储、图形式存储</span></p><div class="exp">四种存储方式对应四类典型产品：键值式（Redis）、文档式（MongoDB）、列式（HBase、Cassandra）、图形式（Neo4j）。★ 没有「行式存储」，那是关系型数据库的形态，对应单选 5.2 选 C。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 5.3</span></div><span class="qno">第 7 题</span></div>
+<div class="qstem">数据仓库系统的组成有：<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">数据仓库、ETL 工具、元数据、访问工具、数据集市、数据仓库管理系统</span></p><div class="exp">数据仓库是「底座」，其余五部分是支撑：ETL 工具（抽取—转换—加载）、元数据（描述数据的数据）、访问工具（报表与 OLAP 客户端）、数据集市（面向部门主题的小型仓库）、数据仓库管理系统（管理平台）。★ 按「数据本体 + 加工工具 + 描述信息 + 使用接口 + 轻量副本 + 管理平台」归类记忆。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 5.4</span></div><span class="qno">第 8 题</span></div>
+<div class="qstem">数据仓库的逻辑模型有：<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">星形模型、雪花形模型、事实星座模型</span></p><div class="exp">星形模型（1 张事实表 + 多张维表，维表不冗余）、雪花形模型（维表进一步规范化拆分为多张表）、事实星座模型（多个事实表共享维表，由多个星形组合而成）。★ 与单选 5.4 互为对照：关系型模式不在其中。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>简答题（要点 + 参考答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">简述 5.1</span></div><span class="qno">第 9 题</span></div>
+<div class="qstem">简述 NoSQL 数据库的特点<span class="src">原文档：第5章（1）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>灵活的数据模型：非关系型，无需预先定义模式，同一集合内文档格式可不同；</li><li>弹性的横向扩展性：多服务器逻辑上视为一个实体，可动态增删节点，数据自动迁移，成本低廉；</li><li>遵循 BASE 特性：基本可用、柔性状态、最终一致（放松强一致性换取高可用与分区容错）；</li><li>存储方式多样（键值式、文档式、列式、图形式），并发读写性能极高；与关系型数据库互补而非取代。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>NoSQL 数据库具有以下特点：</p><p>①<strong>灵活的数据模型</strong>：它是非关系型数据库，具有灵活的数据模型。在创建数据库之前，不需要预先定义数据模式、表的结构；例如在键值式存储与文档式存储中，允许应用在一个单元中存入任何结构的数据，同一集合中文档的格式可以不完全相同，能够方便地存储结构化、半结构化和非结构化数据。</p><p>②<strong>弹性的横向扩展性</strong>：可以将多个服务器从逻辑上视为一个实体，随着负载的变化可将数据库调整分布到多个不同的主机上，可用性高，可支持的数据量大；同时可以在系统运行时动态增加或者删除节点，不需要停机维护，数据即可自动迁移，成本低廉。</p><p>③<strong>遵循 BASE 特性</strong>：与关系型数据库的 ACID 特性不同，NoSQL 数据库保证的是 BASE，即基本可用（Basically Available，允许分布式系统中某部分出现故障时，系统其余部分仍然可用）、柔性状态（Soft State，允许数据状态暂时不一致）和最终一致（Eventually Consistent，将短暂的不一致经纠错处理后转为一致），以放松强一致性来换取高可用性和分区容错性。</p><p>此外，NoSQL 数据库针对特定问题设计，采用键值式、文档式、列式、图形式等多种存储方式，具有极高的并发读写性能。NoSQL 数据库的诞生并不是为了取代关系型数据库，两者之间是一种互补关系，会互相学习对方的优秀特性，以应对日益复杂且严苛的应用需求。</p></div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">简述 5.4</span></div><span class="qno">第 10 题</span></div>
+<div class="qstem">简述 Hadoop 处理框架中 MapReduce 的作业流程<span class="src">原文档：第5章（4）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>输入分片（Split）：把输入的大数据集切分为相互独立的小数据集，交给各节点；</li><li>Map 阶段：各节点并行运行 Map 任务，把键值对映射为中间键值对；</li><li>Shuffle 阶段：按 key 分区、排序、合并，把相同 key 的记录汇聚到同一 Reduce 任务；</li><li>Reduce 阶段：各节点并行汇总、合并中间结果；</li><li>结果输出：写到分布式文件系统（如 HDFS）。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>①<strong>输入分片（Split）</strong>：作业开始时，框架将输入的大数据集分解成成百上千甚至更多相互独立的小数据集（分片），每个分片分别交给集群中的一个节点（通常指一台普通计算机）处理；</p><p>②<strong>Map 阶段</strong>：各节点并行运行 Map 任务，将用户输入的键值对经过一定的映射转变为另一个或一组中间键值对，对各分片数据进行并行计算处理，生成中间结果；</p><p>③<strong>Shuffle（混洗）阶段</strong>：框架对不同 Map 任务输出的中间结果按 key 进行分区、排序与合并，把具有相同 key 的记录汇聚到同一个 Reduce 任务，实现中间结果的规整与传递；</p><p>④<strong>Reduce 阶段</strong>：大量节点利用 Reduce 函数对中间结果列表进行汇总、合并，形成最终结果；</p><p>⑤<strong>结果输出</strong>：将最终结果输出并保存到分布式文件系统（如 HDFS）中。</p></div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>拓展简答（原文档已作答，提纲未单列）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">拓展</span></div><span class="qno">第 11 题</span></div>
+<div class="qstem">简述 OLAP 中的多维分析操作<span class="src">原文档：第3章（6），归入第5章数据仓库</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>钻取（上卷与下钻）：改变维的层次、变换分析粒度；</li><li>切片：在某个维上选定一个取值，观察度量在剩余维上的分布；</li><li>切块：在多个维上同时选定取值范围，得到数据的一个子立方体；</li><li>旋转：变换维的方向，重新安排维的放置，从不同视角观察数据。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>①<strong>钻取（上卷与下钻）</strong>：是改变维的层次、变换分析粒度的操作。上卷沿维的概念分层向上聚合，将低层次的细节数据概括为高层次的汇总数据或减少维数；下钻则相反，从汇总数据深入到细节数据进行观察或增加新维。</p><p>②<strong>切片（Slice）</strong>：在某个维上选定一个取值后，观察度量数据在剩余维上的分布，若剩余的维只有两个，则称为切片。</p><p>③<strong>切块（Dice）</strong>：在多个维上同时选定取值范围，得到数据的一个子立方体，若剩余的维有三个及以上，则称为切块。</p><p>④<strong>旋转（Pivot）</strong>：变换维的方向，即在表格中重新安排维的放置，从不同视角观察数据。</p><p>这些操作使用户能够多角度、多层次地对数据进行分析和比较。</p></div></div></details>
+</div></div>
+</section>
+<nav class="chapnav"><a class="prev" href="topic-04.html">← 上一章：第4章 数据的采集与预处理</a><a class="next" href="topic-06.html">下一章：大数据分析与数据挖掘 →</a></nav>
+</main>
+<footer class="footer">《数据科学导论》复习提纲 · 练习题分类解析 · 整理于 2026</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

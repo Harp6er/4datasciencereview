@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4章 数据的采集与预处理 · 数据科学导论考点复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">数据科学导论 · 考点分类整理</a>
+  <nav class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">速查表</a><a href="index.html#route">复习路线</a></nav>
+</header>
+<div class="tabs"><a class="tab" href="topic-01.html">1</a>
+<a class="tab" href="topic-02.html">2</a>
+<a class="tab" href="topic-03.html">3</a>
+<a class="tab active" href="topic-04.html">4</a>
+<a class="tab" href="topic-05.html">5</a>
+<a class="tab" href="topic-06.html">6</a>
+<a class="tab" href="topic-07.html">7</a>
+<a class="tab" href="topic-08.html">8</a></div>
+<main class="wrap">
+<section class="chapter-head"><span class="chapnum">04</span><h1>第4章 数据的采集与预处理</h1></section>
+<p class="chapter-desc">大数据的四大来源、网络爬虫五步、预处理四步（清洗 → 集成 → 变换 → 归约）及人工/自动清洗的优缺点对比。顺序类考点密集，按流程背最稳。</p>
+<section class="block"><h2>考点讲解</h2>
+
+<p><strong>1. 大数据的四大来源。</strong>商业数据、互联网数据、物联网数据、政府数据。</p>
+<p><strong>2. 数据采集方法。</strong>网络爬虫（最常用）、系统日志采集、传感器/RFID 采集、问卷调查与访谈、API 接口与数据交易/购买。其中网络爬虫五步：确定采集目标 → 获取网页 → 解析网页 → 数据清洗与存储 → 增量采集与维护。</p>
+<p><strong>3. 数据预处理四步（清洗 → 集成 → 变换 → 归约）。</strong></p>
+<ul>
+<li><strong>数据清洗</strong>：处理缺失值（删除/填充）、噪声与异常值、重复数据；分人工清洗与自动清洗，各有优缺点。</li>
+<li><strong>数据集成</strong>：把多源异构数据合并为一致的数据集，解决模式识别与对象匹配、数据冗余、数据冲突的检测与处理三类问题。</li>
+<li><strong>数据变换</strong>：平滑、聚集、数据概化、规范化、属性构造、离散化。</li>
+<li><strong>数据归约</strong>：维归约、数值归约、数据压缩。</li>
+</ul>
+
+</section>
+<section class="block"><h2>做题技巧</h2>
+<ol class="tips"><li>预处理顺序是固定考点：清洗 → 集成 → 变换 → 归约，第一道工序是<strong>数据清洗</strong>（单选 4.4 选 D）。</li><li>采集来源四个全记；选择题问「包括」时选「以上都是」（单选 4.1 选 D）。</li><li>人工清洗 vs 自动清洗按「准确灵活 ↔ 高效统一」对比记，优缺点各写两点就是满分；答完再补一句「预处理整体流程」。</li><li>变换的六项、集成的三项是「逐空对应」，按顺序默写最稳：平滑、聚集、数据概化、规范化、属性构造、离散化。</li><li>归约三方法：维归约（减属性/降维，如 PCA）、数值归约（减数据量，如抽样、直方图）、数据压缩（如小波变换、傅里叶变换）。</li></ol>
+</section>
+<section class="block"><h2>选择题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 4.1</span></div><span class="qno">第 1 题</span></div>
+<div class="qstem">大数据的采集来源包括（　）。</div><ul class="opts"><li><span class="optkey">A</span>商业数据</li><li><span class="optkey">B</span>互联网数据</li><li><span class="optkey">C</span>物联网数据</li><li><span class="optkey">D</span>以上都是</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">D</span></p><div class="exp">大数据的四大来源为商业数据、互联网数据、物联网数据、政府数据，选项 A、B、C 都在其中，故选 D。★ 与填空 4.1 是同一考点：选择题问「是否包括」，填空题问「具体是哪四类」。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 4.4</span></div><span class="qno">第 2 题</span></div>
+<div class="qstem">大数据预处理的第一道工序是（　）。</div><ul class="opts"><li><span class="optkey">A</span>数据归约</li><li><span class="optkey">B</span>数据集成</li><li><span class="optkey">C</span>数据变换</li><li><span class="optkey">D</span>数据清洗</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">D</span></p><div class="exp">预处理的常规顺序是清洗 → 集成 → 变换 → 归约，第一道工序是数据清洗，故选 D。★ 清洗就是处理缺失值、噪声异常值与重复数据；紧接着的「集成」解决多源合并问题。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>填空题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 4.1</span></div><span class="qno">第 3 题</span></div>
+<div class="qstem">大数据的四大主要来源为<u>　　</u>、<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">商业数据、互联网数据、物联网数据、政府数据</span></p><div class="exp">商业数据（交易、CRM、供应链）、互联网数据（网页、日志、社交）、物联网数据（传感器、RFID、监控）、政府数据（公共数据开放）。★ 对应单选 4.1 的 A、B、C 与 D（以上都是）。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 4.3</span></div><span class="qno">第 4 题</span></div>
+<div class="qstem">数据变换涉及内容包括<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">平滑、聚集、数据概化、规范化、属性构造、离散化</span></p><div class="exp">六种常见变换：平滑（去噪声）、聚集（用统计量概括，如求和/求平均）、数据概化（分组聚合）、规范化（标准化、归一化、z-score）、属性构造（生成新属性）、离散化（连续值转分箱）。★ 按「去噪 → 概括 → 统一量纲 → 生成特征 → 离散化」的顺序记忆。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 4.4</span></div><span class="qno">第 5 题</span></div>
+<div class="qstem">数据集成包括<u>　　</u>、<u>　　</u>、<u>　　</u>等问题。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">模式识别和对象匹配、数据冗余、数据冲突的检测与处理</span></p><div class="exp">数据集成是把多源异构数据合并为一致的数据集：①模式识别与对象匹配（同一实体在不同源中的表示要对齐）；②数据冗余（重复记录需识别消除）；③数据冲突的检测与处理（同一实体属性取值矛盾时进行裁决）。★ 与填空 4.3 的区别：4.3 是「改数据」，4.4 是「合数据」。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>简答题（要点 + 参考答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">简述 4.2</span></div><span class="qno">第 6 题</span></div>
+<div class="qstem">简述大数据采集的方法<span class="src">原文档：第3章（2）网络数据采集的步骤</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>确定采集目标：明确采集任务与需求，确定目标网站 URL 及所需数据的范围和格式；</li><li>获取网页：模拟浏览器向目标服务器发送 HTTP 请求，接收响应，获取网页内容；</li><li>解析网页：用正则表达式、XPath 或 HTML 解析器定位并抽取所需数据；</li><li>数据清洗与存储：去重、格式转换、规范化后保存到文件或数据库；</li><li>增量采集与维护：制定采集频率，定期增量采集，及时应对网站结构变化。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>网络数据采集（网络爬虫）一般包括以下步骤：</p><p>①<strong>确定采集目标</strong>：明确采集任务与需求，确定目标网站的 URL 及所需获取的数据范围和格式；</p><p>②<strong>获取网页</strong>：模拟浏览器向目标服务器发送 HTTP 请求，接收服务器返回的响应，获取网页内容；</p><p>③<strong>解析网页</strong>：利用正则表达式、XPath 或 HTML 解析器等对网页进行解析，定位并抽取所需的数据内容；</p><p>④<strong>数据清洗与存储</strong>：对抽取的数据进行去重、格式转换、规范化等清洗处理，并将其保存到文件或数据库中；</p><p>⑤<strong>增量采集与维护</strong>：根据目标网站的更新情况制定采集频率，定期增量采集，并及时应对网站结构变化，保证数据的时效性与完整性。</p></div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">简述 4.4</span></div><span class="qno">第 7 题</span></div>
+<div class="qstem">简述大数据的预处理<span class="src">原文档：第3章（3）两种数据清洗方法的优缺点</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>人工清洗：准确度高、灵活，能处理程序难以定义规则的复杂问题；但规模大时效率低、耗时费力、易出错、成本高；</li><li>自动清洗：效率高、可重复、规则统一，适合海量数据；但依赖预设规则、不够灵活，小规模准确度不如人工，可能误删误改；</li><li>预处理整体流程：清洗 → 集成 → 变换 → 归约（对应填空 4.3、4.4）。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>①<strong>人工清洗</strong>：当记录的属性值有缺失或错误时，通过查找原始记录或请教专家，手工填补、修正数据。</p><p>优点：当缺失、错误的数据比较少时，处理的准确度相对较高，灵活性强，能够处理程序难以定义规则的复杂数据质量问题。</p><p>缺点：当需要清洗的数据规模较大时，效率太低，耗时费力且更容易出错，可行性差，成本高。</p><p>②<strong>自动清洗</strong>：通过已有的程序（工具）按照预设的规则自动检测并处理缺失、异常和错误数据。</p><p>优点：当数据规模很大时处理效率高，可重复执行，规则统一，能够应对海量数据的清洗。</p><p>缺点：在很大程度上依赖于清洗程序和预设规则，不够灵活，处理少量缺失数据时的准确度不如人工清洗，且可能出现误删、误改数据的情况。</p></div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag tag-res">简述 4.6</span></div><span class="qno">第 8 题</span></div>
+<div class="qstem">大数据的预处理<span class="src">提纲列为简述题 4.6</span></div>
+<details class="ans"><summary>查看自拟要点（预留题）</summary><div class="ansbody"><div class="subhead">自拟要点（提纲仅列题，暂无官方参考答案）</div><ul class="pts"><li>数据清洗：缺失值处理（删除/填充）、噪声与异常值处理、重复数据处理；</li><li>数据集成：模式识别与对象匹配、数据冗余、数据冲突的检测与处理（对应填空 4.4）；</li><li>数据变换：平滑、聚集、数据概化、规范化、属性构造、离散化（对应填空 4.3）；</li><li>数据归约：维归约、数值归约、数据压缩三种方法（见下方拓展）；</li><li>意义：预处理质量直接决定后续模型质量，「垃圾进、垃圾出」。</li></ul><div class="note">此题在提纲中列为简述题，但现有材料未给出参考答案；上面是要点提示，可配合对应章节的填空题、选择题答案自问自答，补全自己的表述。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>拓展简答（原文档已作答，提纲未单列）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">拓展</span></div><span class="qno">第 9 题</span></div>
+<div class="qstem">简述数据归约的三种方法<span class="src">原文档：第3章（4）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>维归约：减少属性（维度）个数，如主成分分析、属性子集选择；</li><li>数值归约：用较小的数据表示替代原数据，减少数据对象个数，如抽样、直方图、聚类；</li><li>数据压缩：利用编码或变换技术压缩数据规模，如小波变换、傅里叶变换及无损/有损压缩；</li><li>归约后的数据集规模远小于原始数据，但仍能接近保持原数据的完整性和分析价值。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>①<strong>维归约</strong>：减少数据的属性（维度）个数，如通过主成分分析（PCA）、属性子集选择等方法删除不相关、冗余的属性，用较少的维保留主要信息；</p><p>②<strong>数值归约</strong>：用较小的数据表示形式替代原数据，减少数据对象的个数，如抽样、直方图、聚类等；</p><p>③<strong>数据压缩</strong>：利用编码或变换技术压缩数据规模，如小波变换、傅里叶变换以及无损/有损压缩编码。</p><p>经过归约后的数据集规模远小于原始数据，但仍能接近保持原数据的完整性和分析价值。</p></div></div></details>
+</div></div>
+</section>
+<nav class="chapnav"><a class="prev" href="topic-03.html">← 上一章：第3章 大数据与云计算</a><a class="next" href="topic-05.html">下一章：大数据的存储与处理 →</a></nav>
+</main>
+<footer class="footer">《数据科学导论》复习提纲 · 练习题分类解析 · 整理于 2026</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

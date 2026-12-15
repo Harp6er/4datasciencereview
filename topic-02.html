@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第2章 大数据概述 · 数据科学导论考点复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">数据科学导论 · 考点分类整理</a>
+  <nav class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">速查表</a><a href="index.html#route">复习路线</a></nav>
+</header>
+<div class="tabs"><a class="tab" href="topic-01.html">1</a>
+<a class="tab active" href="topic-02.html">2</a>
+<a class="tab" href="topic-03.html">3</a>
+<a class="tab" href="topic-04.html">4</a>
+<a class="tab" href="topic-05.html">5</a>
+<a class="tab" href="topic-06.html">6</a>
+<a class="tab" href="topic-07.html">7</a>
+<a class="tab" href="topic-08.html">8</a></div>
+<main class="wrap">
+<section class="chapter-head"><span class="chapnum">02</span><h1>第2章 大数据概述</h1></section>
+<p class="chapter-desc">大数据的发展历程、概念与 5V 特征、六类核心技术、大数据的两方面价值。「价值密度低」是本课程最经典的陷阱，单选与填空成对出现。</p>
+<section class="block"><h2>考点讲解</h2>
+
+<p><strong>1. 大数据的发展历程（四阶段）。</strong></p>
+<ul>
+<li><strong>萌芽阶段</strong>：数据量开始快速增长，「大数据」概念被提出，并以 3V 加以描述；</li>
+<li><strong>突破阶段</strong>：云计算出现，Google 发表 GFS、MapReduce、BigTable 等论文，Hadoop 开源，大数据从概念走向工程实现；</li>
+<li><strong>成熟阶段</strong>：大数据平台与产品成型（Hive、Spark、各类 NoSQL 数据库普及），开始在企业级场景大规模落地；</li>
+<li><strong>应用阶段</strong>：与人工智能、物联网、智慧城市深度融合，上升为国家战略层面的基础性资源。</li>
+</ul>
+<p><strong>2. 大数据的特征（5V）。</strong>数据量大（Volume）、数据类型繁多（Variety）、处理速度快（Velocity）、价值密度低（Value）、真实性强（Veracity）。</p>
+<p><strong>3. 大数据的核心技术（六类）。</strong>采集 → 预处理 → 存储与管理 → 处理与计算 → 分析与挖掘 → 可视化；此外，大数据安全与隐私保护技术是贯穿全程的支撑技术。</p>
+<p><strong>4. 大数据的价值。</strong>①<strong>发现规律</strong>：从海量数据中归纳出过去未被认识的模式、关联与规律；②<strong>预测未来</strong>：基于所得规律对未知情形作出预测，为决策提供依据。</p>
+
+</section>
+<section class="block"><h2>做题技巧</h2>
+<ol class="tips"><li>5V 里最容易设陷阱的是 Value：本课程的表述是「价值密度<strong>低</strong>」（总量大、密度低），选项写「价值密度大」就是错的（单选 2.3 选 B）。</li><li>五个特征要写全五项，按「量大—类多—快—密度低—真」的顺序默写。</li><li>四阶段按「概念 → 工程 → 产品 → 融合」递进记忆；空里填「突破阶段、成熟阶段、应用阶段」。</li><li>简述「核心技术」按「采—处—存—算—挖—看」六字诀，每条写一句展开，最后补一句安全与隐私技术作为支撑。</li><li>「大数据与数据科学的关系」要写成双向：大数据为数据科学提供研究对象与驱动力，数据科学为大数据提供理论与技术支撑。</li></ol>
+</section>
+<section class="block"><h2>选择题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">单选 2.3</span></div><span class="qno">第 1 题</span></div>
+<div class="qstem">以下（　）不是大数据的特征。</div><ul class="opts"><li><span class="optkey">A</span>数据量大</li><li><span class="optkey">B</span>价值密度大</li><li><span class="optkey">C</span>数据种类繁多</li><li><span class="optkey">D</span>处理速度快</li></ul>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">B</span></p><div class="exp">大数据的五个特征是：数据量大、数据类型繁多、处理速度快、价值密度低、真实性强。大数据总量价值高，但<strong>价值密度低</strong>；选项 B 说「价值密度大」，方向相反，不是其特征，故选 B。★★ 这是本章最高频的错点，与填空 2.3 的「价值密度低」必须成对记忆。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>填空题（题干 + 答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 2.1</span></div><span class="qno">第 2 题</span></div>
+<div class="qstem">大数据发展的四阶段分别是：萌芽阶段、<u>　　</u>、<u>　　</u>和<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">突破阶段、成熟阶段、应用阶段</span></p><div class="exp">四阶段是递进关系：萌芽（概念提出）→ 突破（云计算出现、Hadoop 开源，进入工程实现）→ 成熟（平台化产品与企业应用）→ 应用（与人工智能、智慧城市深度结合）。★ 用「概念 → 工程 → 产品 → 融合」记。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 2.3</span></div><span class="qno">第 3 题</span></div>
+<div class="qstem">大数据的五个特征是：<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>、<u>　　</u>。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">数据量大、数据类型繁多、处理速度快、价值密度低、真实性强</span></p><div class="exp">即常说的 5V：Volume、Variety、Velocity、Value、Veracity。★「价值密度低」是本课程表述与通用说法差异最大的一条，务必记牢；对应单选 2.3 的答案 B。</div></div></details>
+</div><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">填空 2.4</span></div><span class="qno">第 4 题</span></div>
+<div class="qstem">大数据的价值体现在<u>　　</u>和<u>　　</u>两个方面。</div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><p class="ansline"><b>答案：</b><span class="anskey">发现规律、预测未来</span></p><div class="exp">大数据的价值一是从海量数据中发现规律与知识（说明过去），二是基于规律对未知进行预测、支持决策（预知未来）。★ 可记成「发现规律 + 预测未来」，也可与简答题「大数据与数据科学的关系」互相印证。</div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>简答题（要点 + 参考答案）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">简述 2.2</span></div><span class="qno">第 5 题</span></div>
+<div class="qstem">列出大数据的核心技术<span class="src">原文档：第2章（2）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>大数据采集技术、大数据预处理技术、大数据存储与管理技术；</li><li>大数据处理与计算技术、大数据分析与挖掘技术、大数据可视化技术（另补安全与隐私保护技术作支撑）。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>①<strong>大数据采集技术</strong>：通过 RFID、传感器、日志采集、网络爬虫、ETL 工具等，从多种数据源获取结构化、半结构化和非结构化数据；</p><p>②<strong>大数据预处理技术</strong>：对采集到的数据进行辨析、抽取、清洗、转换和集成，去除噪声与冗余，提高数据质量，为后续分析奠定基础；</p><p>③<strong>大数据存储与管理技术</strong>：利用分布式文件系统（HDFS）、NoSQL 数据库、数据仓库、云数据库等，实现海量数据的高效存储和管理；</p><p>④<strong>大数据处理与计算技术</strong>：采用 MapReduce、Spark、Storm 等分布式并行计算框架，实现对海量数据的批处理、流处理等计算；</p><p>⑤<strong>大数据分析与挖掘技术</strong>：运用统计分析、机器学习、数据挖掘等算法，从数据中发现规律、提取价值；</p><p>⑥<strong>大数据可视化技术</strong>：将分析结果以图形、图表等直观方式展现，帮助人们理解数据、辅助决策。</p><p>此外，大数据安全与隐私保护技术也是重要的支撑技术。</p></div></div></details>
+</div></div>
+</section>
+<section class="block"><h2>拓展简答（原文档已作答，提纲未单列）</h2>
+<div class="qlist"><div class="qcard">
+<div class="qhead"><div class="qhead-l"><span class="qtag">拓展</span></div><span class="qno">第 6 题</span></div>
+<div class="qstem">简述大数据与数据科学的关系<span class="src">原文档：第2章（4）</span></div>
+<details class="ans"><summary>显示答案与解析</summary><div class="ansbody"><div class="subhead">答题要点</div><ul class="pts"><li>大数据是数据科学产生和发展的重要驱动力，也是数据科学的主要研究对象和实践场景；</li><li>数据科学为大数据提供理论指导与技术支撑；</li><li>二者相辅相成、共同发展，大数据应用中的新问题反过来推动数据科学理论与技术前进。</li></ul><div class="subhead">参考答案</div><div class="ref"><p>大数据与数据科学相互依存、相互促进，联系十分紧密。</p><p>①大数据是数据科学产生和发展的重要驱动力，同时为数据科学提供了丰富的研究对象和实践场景。</p><p>②数据科学为大数据提供理论指导与技术支撑。</p><p>③二者相辅相成、共同发展：数据科学是一门以数据为研究对象的交叉学科，大数据是其主要研究对象和应用载体；大数据应用中不断出现的新问题，又反过来推动数据科学理论与技术的发展。</p></div></div></details>
+</div></div>
+</section>
+<nav class="chapnav"><a class="prev" href="topic-01.html">← 上一章：第1章 数据科学概述</a><a class="next" href="topic-03.html">下一章：大数据与云计算 →</a></nav>
+</main>
+<footer class="footer">《数据科学导论》复习提纲 · 练习题分类解析 · 整理于 2026</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
